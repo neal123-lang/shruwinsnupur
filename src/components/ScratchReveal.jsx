@@ -314,11 +314,11 @@ export default function ScratchReveal() {
                   </div>
 
                   <p className="font-heading text-lg font-semibold tracking-wide text-[#4B1022] md:text-xl">
-                    29th January, 2027
+                    28th February, 2027
                   </p>
 
                   <p className="mt-2 font-body text-xs tracking-[0.2em] text-[#8E263E]">
-                    FRIDAY
+                    SUNDAY
                   </p>
 
                   <div className="mx-auto my-4 h-px w-12 bg-[#C5A15C]/70" />

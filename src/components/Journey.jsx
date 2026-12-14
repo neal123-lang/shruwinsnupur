@@ -11,10 +11,10 @@ import {
 } from "lucide-react";
 
 const galleryImages = [
-  // { src: "/images/gallery-1.jpeg", alt: "Our journey together" },
-  // { src: "/images/gallery-2.jpeg", alt: "A beautiful memory" },
-  // { src: "/images/gallery-3.jpeg", alt: "Together forever" },
-  // { src: "/images/gallery-4.jpeg", alt: "A special moment" },
+  { src: "/images/gallery-1.png", alt: "Our journey together" },
+  { src: "/images/gallery-2.jpeg", alt: "A beautiful memory" },
+  { src: "/images/gallery-3.jpeg", alt: "Together forever" },
+  { src: "/images/gallery-4.jpeg", alt: "A special moment" },
   // { src: "/images/gallery-5.jpeg", alt: "Our favourite memory" },
   // { src: "/images/gallery-6.jpeg", alt: "Celebrating love" },
 ];
@@ -158,7 +158,7 @@ const Journey = () => {
                 </p>
 
                 <h3 className="mt-3 font-calligraphy text-4xl text-white md:text-7xl">
-                  Ayushi & Shikhar
+                  Nupur & Shruvin
                 </h3>
               </div>
 

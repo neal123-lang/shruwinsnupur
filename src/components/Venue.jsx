@@ -80,11 +80,11 @@ const Venue = () => {
                   </p>
 
                   <h3 className="font-calligraphy text-4xl leading-tight text-[#FFF8ED] md:text-5xl">
-                    Chokar Dhani
+                    Agrasen Foundation
                   </h3>
 
                   <p className="mt-3 font-heading text-sm italic tracking-wider text-[#E8D5A3] md:text-base">
-                    Raipur, Chhattisgarh
+                    Ahmedabad, Gujarat
                   </p>
 
                   <div className="my-7 flex items-center justify-center gap-3">
@@ -94,9 +94,7 @@ const Venue = () => {
                   </div>
 
                   <p className="mx-auto max-w-xs font-body text-sm leading-7 text-[#FFF8ED]/75">
-                    Kh No. 48/2, Near Agrasen Dham,
-                    Fundahar, Raipur,
-                    Chhattisgarh 492001
+                     Club O7 Rd, Shela, Ahmedabad, Gujarat 380057
                   </p>
 
                   <Link
@@ -109,6 +107,8 @@ const Venue = () => {
                     Get Directions
                   </Link>
 
+                 
+
                 </div>
               </div>
 
@@ -118,8 +118,8 @@ const Venue = () => {
                 <div className="relative h-full min-h-[340px] overflow-hidden rounded-xl border border-[#C5A15C]/50 bg-[#FFF8ED] md:min-h-[448px]">
 
                   <iframe
-                    title="Chokar Dhani Raipur Location Map"
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3719.1202595446557!2d81.6928430750864!3d21.22707928047209!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a28c3ce540a2d81%3A0xf7d4044a5ced8c7a!2sChokar%20Dhani%2C%20Raipur!5e0!3m2!1sen!2sin!4v1796315789220!5m2!1sen!2sin"
+                    title="Agrassen Foundation Location Map"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3672.454121317898!2d72.46148222513992!3d23.007092529184433!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e9bad0097018b%3A0xb3b99250cd4c6d91!2sAgrasen%20Foundation!5e0!3m2!1sen!2sin!4v1797257254095!5m2!1sen!2sin"
                     className="absolute inset-0 h-full w-full"
                     style={{ border: 0 }}
                     allowFullScreen
@@ -131,7 +131,7 @@ const Venue = () => {
                   <div className="absolute left-4 top-4 z-10 flex items-center gap-2 rounded-lg border border-[#C5A15C]/40 bg-[#FFF8ED]/95 px-4 py-3 shadow-lg backdrop-blur-md">
                     <MapPin size={15} className="text-[#8E263E]" />
                     <span className="font-body text-[10px] font-bold uppercase tracking-[0.15em] text-[#64172D]">
-                      Chokar Dhani
+                      Agrasen Foundation
                     </span>
                   </div>
 

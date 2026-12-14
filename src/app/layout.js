@@ -33,7 +33,7 @@ const allura = Allura({
 });
 
 export const metadata = {
-  title: "Ayushi & Shikhar Wedding",
+  title: "Nupur & Shruvin Wedding",
 };
 
 export default function RootLayout({ children }) {

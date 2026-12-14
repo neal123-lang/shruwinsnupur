@@ -4,7 +4,7 @@
 import { Clock, Heart, Sparkles } from "lucide-react";
 import { useEffect, useState } from "react";
 
-const weddingDate = new Date("2027-01-29T00:00:00").getTime();
+const weddingDate = new Date("2027-02-28T00:00:00").getTime();
 
 const initialTime = {
   days: "00",
@@ -168,7 +168,7 @@ export default function Counter() {
             </p>
 
             <h3 className="font-heading text-xl font-medium tracking-[0.18em] text-[#FFF8ED] md:text-2xl">
-              29 JANUARY 2027
+              28 FEBRUARY 2027
             </h3>
 
             <div className="mt-5 flex items-center gap-3">

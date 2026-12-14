@@ -17,14 +17,14 @@ const Hero = () => {
       {/* Background Video */}
       <div className="absolute inset-0 z-0">
         <video
-          src="/video/Ayushi & Shikhar_Banner Video.mp4"
+          src="/banner_video.mp4"
           autoPlay
           muted
           loop
           playsInline
           preload="auto"
           className="h-full w-full object-cover object-center"
-          aria-label="Ayushi and Shikhar wedding banner video"
+          aria-label="Nupur and Shruvin wedding banner video"
         />
 
         {/* Optional Overlay */}

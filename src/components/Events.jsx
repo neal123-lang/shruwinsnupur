@@ -14,56 +14,59 @@ import {
 const events = [
   {
     number: "01",
-    date: "28",
-    month: "JANUARY",
+    date: "27",
+    month: "FEBRUARY",
     year: "2027",
     title: "Night of Love & Celebration",
-    subtitle: "Mehendi & Sangeet",
+    subtitle: "Chunri & Sangeet",
     description:
       "An evening of music, dance and vibrant Mehendi festivities as we come together to celebrate love, laughter and the joy of upcoming wedding celebrations.",
-    time: "06:00 PM onwards",
+    time: "04:15 PM onwards",
+    venue: "Agrasen Foundation",
     icon: Music2,
     video: "/video/mehendi.mp4",
   },
   {
     number: "02",
-    date: "29",
-    month: "JANUARY",
+    date: "28",
+    month: "FEBRUARY",
     year: "2027",
     title: "Rang, Phool & Pyaar",
     subtitle: "The Haldi Ceremony",
     description:
       "A joyful gathering of loved ones, filled with the warmth of Haldi, heartfelt blessings and beautiful moments as we prepare to celebrate the wedding.",
-    time: "10:00 AM onwards",
+    time: "09:00 AM onwards",
+    venue: "The Spenta 2",
     icon: Flower2,
     video: "/video/haldi.mp4",
   },
   {
     number: "03",
-    date: "29",
-    month: "JANUARY",
+    date: "28",
+    month: "FEBRUARY",
     year: "2027",
     title: "Baraat & Varmala",
     subtitle: "The Wedding Celebration",
     description:
       "A grand celebration of two families coming together, filled with music, traditions, heartfelt blessings and the beautiful moment of exchanging garlands.",
-    time: "08:00 PM onwards",
+    time: "07:15 PM onwards",
+    venue: "Agrasen Foundation",
     icon: Gem,
     video: "/video/wedding.mp4",
   },
-  {
-    number: "04",
-    date: "29",
-    month: "JANUARY",
-    year: "2027",
-    title: "Pheras",
-    subtitle: "The Sacred Beginning",
-    description:
-      "A beautiful union of two souls as we take our sacred vows, promising a lifetime of love, companionship and togetherness.",
-    time: "11:30 PM onwards",
-    icon: Crown,
-    video: "/video/wedding.mp4",
-  },
+  // {
+  //   number: "04",
+  //   date: "29",
+  //   month: "JANUARY",
+  //   year: "2027",
+  //   title: "Pheras",
+  //   subtitle: "The Sacred Beginning",
+  //   description:
+  //     "A beautiful union of two souls as we take our sacred vows, promising a lifetime of love, companionship and togetherness.",
+  //   time: "11:30 PM onwards",
+  //   icon: Crown,
+  //   video: "/video/wedding.mp4",
+  // },
 ];
 
 const Events = () => {
@@ -202,7 +205,7 @@ const Events = () => {
                       <div className="flex items-center justify-center gap-2 text-center">
                         <Sparkles size={12} className="shrink-0 text-[#A47D38]" />
                         <span className="font-body text-[11px] tracking-wide text-[#75645D]">
-                          Chokar Dhani, Raipur, India
+                          {event.venue}
                         </span>
                       </div>
 
