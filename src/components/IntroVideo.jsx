@@ -44,7 +44,7 @@ const IntroVideo = ({ onComplete }) => {
 
     transitionTimerRef.current = setTimeout(() => {
       onComplete?.();
-    }, 500);
+    }, 100);
   };
 
   // Start playback from an actual user interaction

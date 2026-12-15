@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 
 const galleryImages = [
-  { src: "/images/gallery-1.png", alt: "Our journey together" },
+  { src: "/images/gallery-1.PNG", alt: "Our journey together" },
   { src: "/images/gallery-2.jpeg", alt: "A beautiful memory" },
   { src: "/images/gallery-3.jpeg", alt: "Together forever" },
   { src: "/images/gallery-4.jpeg", alt: "A special moment" },
@@ -68,9 +68,9 @@ const Journey = () => {
             className="mx-auto mb-5 text-[#C5A15C]"
           />
 
-          <p className="mb-4 font-body text-xs uppercase tracking-[0.4em] text-[#A17B3C]">
+          {/* <p className="mb-4 font-body text-xs uppercase tracking-[0.4em] text-[#A17B3C]">
             Since 2024
-          </p>
+          </p> */}
 
           <h2 className="font-calligraphy text-5xl text-[#64172D] md:text-7xl">
             Our Journey
@@ -88,11 +88,11 @@ const Journey = () => {
             <div className="h-px w-16 bg-[#C5A15C]/60" />
           </div>
 
-          <p className="mx-auto max-w-xl font-body text-sm leading-relaxed text-[#66534F] md:text-base">
+          {/* <p className="mx-auto max-w-xl font-body text-sm leading-relaxed text-[#66534F] md:text-base">
             Different cultures, one neighbourhood, one beautiful story.
             More than two years of love, memories and choosing each other
             through every high and low.
-          </p>
+          </p> */}
 
         </div>
 
@@ -129,9 +129,9 @@ const Journey = () => {
                     Our Beautiful Memories
                   </p>
 
-                  <p className="mt-3 font-body text-[10px] tracking-[0.3em] text-[#E8D5A3]">
+                  {/* <p className="mt-3 font-body text-[10px] tracking-[0.3em] text-[#E8D5A3]">
                     A LOVE STORY SINCE 2024
-                  </p>
+                  </p> */}
 
                   <div className="mt-6 flex items-center gap-3">
                     <div className="h-px w-10 bg-[#C5A15C]/70" />
@@ -153,9 +153,9 @@ const Journey = () => {
 
               {/* Caption */}
               <div className="absolute bottom-8 left-8 md:bottom-12 md:left-12">
-                <p className="font-body text-[10px] uppercase tracking-[0.35em] text-[#E8D5A3] md:text-xs">
+                {/* <p className="font-body text-[10px] uppercase tracking-[0.35em] text-[#E8D5A3] md:text-xs">
                   A Love Story Since 2024
-                </p>
+                </p> */}
 
                 <h3 className="mt-3 font-calligraphy text-4xl text-white md:text-7xl">
                   Nupur & Shruvin

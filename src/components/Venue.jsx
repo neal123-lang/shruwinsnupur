@@ -97,6 +97,33 @@ const Venue = () => {
                      Club O7 Rd, Shela, Ahmedabad, Gujarat 380057
                   </p>
 
+                  {/* CHECK-IN / CHECK-OUT */}
+<div className="mx-auto mt-7 grid max-w-sm grid-cols-2 gap-3">
+  <div className="border border-[#D8B66A]/30 bg-[#D8B66A]/[0.06] px-4 py-5">
+    <p className="mb-2 font-body text-[9px] font-semibold uppercase tracking-[0.25em] text-[#D8B66A]">
+      Check-in
+    </p>
+    <p className="font-heading text-base text-[#FFF8ED]">
+      27th Feb 2027
+    </p>
+    <p className="mt-1 font-body text-xs tracking-wider text-[#E8D5A3]">
+      12:00 PM
+    </p>
+  </div>
+
+  <div className="border border-[#D8B66A]/30 bg-[#D8B66A]/[0.06] px-4 py-5">
+    <p className="mb-2 font-body text-[9px] font-semibold uppercase tracking-[0.25em] text-[#D8B66A]">
+      Check-out
+    </p>
+    <p className="font-heading text-base text-[#FFF8ED]">
+      1st Mar 2027
+    </p>
+    <p className="mt-1 font-body text-xs tracking-wider text-[#E8D5A3]">
+      10:00 AM
+    </p>
+  </div>
+</div>
+
                   <Link
                     href="https://www.google.com/maps/search/?api=1&query=Chokar+Dhani+Raipur+Chhattisgarh"
                     target="_blank"
@@ -113,7 +140,7 @@ const Venue = () => {
               </div>
 
               {/* Map panel */}
-              <div className="relative min-h-[340px] bg-[#E8D5A3] p-3 md:min-h-[480px] md:p-4">
+              {/* <div className="relative min-h-[340px] bg-[#E8D5A3] p-3 md:min-h-[480px] md:p-4">
 
                 <div className="relative h-full min-h-[340px] overflow-hidden rounded-xl border border-[#C5A15C]/50 bg-[#FFF8ED] md:min-h-[448px]">
 
@@ -127,7 +154,7 @@ const Venue = () => {
                     referrerPolicy="strict-origin-when-cross-origin"
                   />
 
-                  {/* Map label */}
+                
                   <div className="absolute left-4 top-4 z-10 flex items-center gap-2 rounded-lg border border-[#C5A15C]/40 bg-[#FFF8ED]/95 px-4 py-3 shadow-lg backdrop-blur-md">
                     <MapPin size={15} className="text-[#8E263E]" />
                     <span className="font-body text-[10px] font-bold uppercase tracking-[0.15em] text-[#64172D]">
@@ -136,7 +163,7 @@ const Venue = () => {
                   </div>
 
                 </div>
-              </div>
+              </div> */}
 
             </div>
 
