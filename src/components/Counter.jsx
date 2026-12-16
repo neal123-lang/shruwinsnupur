@@ -58,9 +58,9 @@ export default function Counter() {
 
   const countdownItems = [
     { label: "Days", value: timeLeft.days },
-    { label: "Hours", value: timeLeft.hours },
-    { label: "Minutes", value: timeLeft.minutes },
-    { label: "Seconds", value: timeLeft.seconds },
+    { label: "Hrs", value: timeLeft.hours },
+    { label: "Mins", value: timeLeft.minutes },
+    { label: "Secs", value: timeLeft.seconds },
   ];
 
   return (
@@ -95,12 +95,12 @@ export default function Counter() {
             </span>
           </div>
 
-          <h2 className="font-calligraphy text-5xl leading-tight text-[#FFF8ED] md:text-7xl lg:text-8xl">
+          {/* <h2 className="font-calligraphy text-5xl leading-tight text-[#FFF8ED] md:text-7xl lg:text-8xl">
             Counting Down
             <span className="mt-1 block text-[#D8B66A]">
               to Forever
             </span>
-          </h2>
+          </h2> */}
 
           <div className="my-7 flex items-center justify-center gap-4">
             <div className="h-px w-16 bg-gradient-to-r from-transparent to-[#C5A15C]/70 md:w-24" />
@@ -112,11 +112,11 @@ export default function Counter() {
             <div className="h-px w-16 bg-gradient-to-l from-transparent to-[#C5A15C]/70 md:w-24" />
           </div>
 
-          <p className="mx-auto max-w-lg font-body text-xs leading-7 tracking-wide text-[#E8D5A3]/80 md:text-sm">
+          {/* <p className="mx-auto max-w-lg font-body text-xs leading-7 tracking-wide text-[#E8D5A3]/80 md:text-sm">
             Every second brings us closer to the beginning of our
             beautiful forever. We cannot wait to celebrate this special
             moment with you.
-          </p>
+          </p> */}
         </div>
 
         {/* Countdown cards */}

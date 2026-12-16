@@ -158,9 +158,9 @@ const page = () => {
     </div>
 
     {/* Small finishing detail */}
-    <p className="mt-7 text-center font-body text-[8px] uppercase tracking-[0.4em] text-[#A47D38]/80">
+    {/* <p className="mt-7 text-center font-body text-[8px] uppercase tracking-[0.4em] text-[#A47D38]/80">
       A New Chapter • A Lifetime of Love
-    </p>
+    </p> */}
 
   </div>
 </section>

@@ -1,7 +1,7 @@
-
 "use client";
 
 import React, { useState } from "react";
+
 import {
   Heart,
   ChevronLeft,
@@ -20,6 +20,8 @@ const galleryImages = [
 ];
 
 const Journey = () => {
+  const [touchStart, setTouchStart] = useState(null);
+  const [touchEnd, setTouchEnd] = useState(null);
   const [activeImage, setActiveImage] = useState(0);
 
   const nextImage = () => {
@@ -30,13 +32,38 @@ const Journey = () => {
   const prevImage = () => {
     if (galleryImages.length === 0) return;
     setActiveImage(
-      (prev) => (prev - 1 + galleryImages.length) % galleryImages.length
+      (prev) => (prev - 1 + galleryImages.length) % galleryImages.length,
     );
+  };
+
+  const minSwipeDistance = 45;
+
+  const handleTouchStart = (e) => {
+    setTouchEnd(null);
+    setTouchStart(e.targetTouches[0].clientX);
+  };
+
+  const handleTouchMove = (e) => {
+    setTouchEnd(e.targetTouches[0].clientX);
+  };
+
+  const handleTouchEnd = () => {
+    if (touchStart === null || touchEnd === null) return;
+
+    const distance = touchStart - touchEnd;
+
+    if (distance > minSwipeDistance) {
+      nextImage();
+    } else if (distance < -minSwipeDistance) {
+      prevImage();
+    }
+
+    setTouchStart(null);
+    setTouchEnd(null);
   };
 
   return (
     <section className="relative overflow-hidden bg-[#FFF8ED] px-5 py-16 md:px-8 md:py-28">
-
       {/* Decorative Background */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
         <span className="absolute left-[8%] top-[12%] text-3xl text-[#C5A15C]/30">
@@ -59,14 +86,9 @@ const Journey = () => {
       </div>
 
       <div className="relative mx-auto max-w-6xl">
-
         {/* Section Heading */}
         <div className="mb-14 text-center">
-
-          <Sparkles
-            size={23}
-            className="mx-auto mb-5 text-[#C5A15C]"
-          />
+          <Sparkles size={23} className="mx-auto mb-5 text-[#C5A15C]" />
 
           {/* <p className="mb-4 font-body text-xs uppercase tracking-[0.4em] text-[#A17B3C]">
             Since 2024
@@ -79,11 +101,7 @@ const Journey = () => {
           <div className="my-6 flex items-center justify-center gap-4">
             <div className="h-px w-16 bg-[#C5A15C]/60" />
 
-            <Heart
-              size={15}
-              fill="currentColor"
-              className="text-[#8E263E]"
-            />
+            <Heart size={15} fill="currentColor" className="text-[#8E263E]" />
 
             <div className="h-px w-16 bg-[#C5A15C]/60" />
           </div>
@@ -93,16 +111,17 @@ const Journey = () => {
             More than two years of love, memories and choosing each other
             through every high and low.
           </p> */}
-
         </div>
 
         {/* Main Image Carousel */}
         <div className="relative">
-
           <div className="relative overflow-hidden rounded-2xl border border-[#C5A15C]/60 bg-[#E8D5A3] p-2 shadow-[0_25px_70px_rgba(75,16,34,0.15)] md:p-3">
-
-            <div className="relative aspect-[4/5] overflow-hidden rounded-xl bg-[#64172D] sm:aspect-[4/3] md:aspect-[16/8]">
-
+            <div
+              className="relative aspect-[4/5] overflow-hidden rounded-xl bg-[#64172D] sm:aspect-[4/3] md:aspect-[16/8] touch-pan-y select-none"
+              onTouchStart={handleTouchStart}
+              onTouchMove={handleTouchMove}
+              onTouchEnd={handleTouchEnd}
+            >
               {galleryImages.length > 0 ? (
                 galleryImages.map((image, index) => (
                   <img
@@ -193,7 +212,6 @@ const Journey = () => {
                   {String(galleryImages.length).padStart(2, "0")}
                 </div>
               )}
-
             </div>
           </div>
 
@@ -223,7 +241,6 @@ const Journey = () => {
             ))}
           </div>
           */}
-
         </div>
 
         {/* Our Story */}
@@ -254,7 +271,6 @@ const Journey = () => {
 
         </div>
         */}
-
       </div>
     </section>
   );

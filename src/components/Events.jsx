@@ -36,7 +36,7 @@ const events = [
     description:
       "A joyful gathering of loved ones, filled with the warmth of Haldi, heartfelt blessings and beautiful moments as we prepare to celebrate the wedding.",
     time: "09:00 AM onwards",
-    venue: "The Spenta 2",
+    venue: "Kautilya Royal",
     icon: Flower2,
     video: "/video/haldi.mp4",
   },
@@ -204,7 +204,7 @@ const Events = () => {
 
                       <div className="flex items-center justify-center gap-2 text-center">
                         <Sparkles size={12} className="shrink-0 text-[#A47D38]" />
-                        <span className="font-body text-[11px] tracking-wide text-[#75645D]">
+                        <span className="font-body text-[14px] tracking-wide text-[#75645D]">
                           {event.venue}
                         </span>
                       </div>

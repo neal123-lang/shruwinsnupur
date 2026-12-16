@@ -45,10 +45,10 @@ const Venue = () => {
             <div className="h-px w-16 bg-[#C5A15C]/60" />
           </div>
 
-          <p className="mx-auto max-w-lg font-body text-sm leading-7 text-[#75645D]">
+          {/* <p className="mx-auto max-w-lg font-body text-sm leading-7 text-[#75645D]">
             A beautiful place, a special day, and the beginning of
             forever. We would love to have you with us.
-          </p>
+          </p> */}
         </div>
 
         {/* Venue information */}
@@ -125,7 +125,7 @@ const Venue = () => {
 </div>
 
                   <Link
-                    href="https://www.google.com/maps/search/?api=1&query=Chokar+Dhani+Raipur+Chhattisgarh"
+                    href="https://maps.app.goo.gl/mgXPEsYJ3iFfDKYn7"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group mt-9 inline-flex min-h-[52px] items-center justify-center gap-3 border border-[#D8B66A] bg-[#C5A15C] px-7 py-4 font-body text-[10px] font-bold uppercase tracking-[0.2em] text-[#4B1022] transition-all duration-500 hover:bg-[#E8D5A3] hover:shadow-[0_8px_30px_rgba(197,161,92,0.2)]"
@@ -168,13 +168,13 @@ const Venue = () => {
             </div>
 
             {/* Bottom detail strip */}
-            <div className="flex flex-wrap items-center justify-center gap-3 border-t border-[#C5A15C]/30 bg-[#FFF8ED] px-5 py-5 text-center">
+            {/* <div className="flex flex-wrap items-center justify-center gap-3 border-t border-[#C5A15C]/30 bg-[#FFF8ED] px-5 py-5 text-center">
               <Sparkles size={13} className="text-[#C5A15C]" />
               <p className="font-body text-[9px] font-semibold uppercase tracking-[0.25em] text-[#806020]">
                 We look forward to celebrating with you
               </p>
               <Sparkles size={13} className="text-[#C5A15C]" />
-            </div>
+            </div> */}
 
           </div>
         </div>
