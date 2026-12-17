@@ -120,44 +120,38 @@ export default function Counter() {
         </div>
 
         {/* Countdown cards */}
-        <div className="mx-auto grid max-w-4xl grid-cols-2 gap-3 sm:gap-5 md:grid-cols-4 md:gap-6">
-          {countdownItems.map((item, index) => (
-            <div
-              key={item.label}
-              className="group relative"
-            >
-              {/* Outer gold border */}
-              <div className="relative rounded-xl border border-[#C5A15C]/40 bg-gradient-to-b from-[#8E263E]/80 to-[#64172D]/90 p-[1px] shadow-[0_15px_45px_rgba(0,0,0,0.2)] transition-all duration-500 hover:-translate-y-2 hover:border-[#D8B66A]/80 hover:shadow-[0_20px_50px_rgba(0,0,0,0.3)]">
+        {/* Countdown cards */}
+<div className="mx-auto grid max-w-5xl grid-cols-4 gap-2 sm:gap-4 md:gap-6">
+  {countdownItems.map((item) => (
+    <div key={item.label} className="group relative min-w-0">
+      <div className="relative rounded-lg border border-[#C5A15C]/40 bg-gradient-to-b from-[#8E263E]/80 to-[#64172D]/90 p-[1px] shadow-[0_15px_45px_rgba(0,0,0,0.2)] transition-all duration-500 hover:-translate-y-2 hover:border-[#D8B66A]/80">
 
-                <div className="relative flex min-h-[125px] flex-col items-center justify-center overflow-hidden rounded-xl bg-gradient-to-b from-[#761E36] to-[#4B1022] px-4 py-6 md:min-h-[155px] md:py-8">
+        <div className="relative flex min-h-[95px] flex-col items-center justify-center overflow-hidden rounded-lg bg-gradient-to-b from-[#761E36] to-[#4B1022] px-1 py-4 sm:min-h-[125px] sm:px-3 sm:py-6 md:min-h-[155px]">
 
-                  {/* Card shine */}
-                  <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(216,182,106,0.13),_transparent_70%)]" />
+          {/* Card shine */}
+          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(216,182,106,0.13),_transparent_70%)]" />
 
-                  {/* Top decorative line */}
-                  <div className="absolute left-1/2 top-0 h-[2px] w-12 -translate-x-1/2 bg-gradient-to-r from-transparent via-[#D8B66A] to-transparent" />
+          {/* Top decorative line */}
+          <div className="absolute left-1/2 top-0 h-[2px] w-8 -translate-x-1/2 bg-gradient-to-r from-transparent via-[#D8B66A] to-transparent sm:w-12" />
 
-                  <span className="relative font-heading text-4xl font-semibold tabular-nums tracking-wider text-[#FFF8ED] md:text-5xl lg:text-6xl">
-                    {item.value}
-                  </span>
+          <span className="relative font-heading text-2xl font-semibold tabular-nums tracking-wide text-[#FFF8ED] sm:text-4xl md:text-5xl lg:text-6xl">
+            {item.value}
+          </span>
 
-                  <div className="my-3 h-px w-8 bg-[#C5A15C]/50" />
+          <div className="my-2 h-px w-6 bg-[#C5A15C]/50 sm:my-3 sm:w-8" />
 
-                  <span className="relative font-body text-[9px] font-semibold uppercase tracking-[0.3em] text-[#D8B66A] md:text-[10px]">
-                    {item.label}
-                  </span>
+          <span className="relative font-body text-[7px] font-semibold uppercase tracking-[0.15em] text-[#D8B66A] sm:text-[9px] sm:tracking-[0.3em] md:text-[10px]">
+            {item.label}
+          </span>
 
-                  {/* Bottom corner decoration */}
-                  <div className="absolute bottom-3 right-3 h-2 w-2 rotate-45 border border-[#C5A15C]/40" />
-                  <div className="absolute bottom-3 left-3 h-2 w-2 rotate-45 border border-[#C5A15C]/40" />
-                </div>
-              </div>
-
-              {/* Gold glow */}
-              <div className="pointer-events-none absolute -inset-2 -z-10 rounded-2xl bg-[#C5A15C]/5 opacity-0 blur-xl transition-opacity duration-500 group-hover:opacity-100" />
-            </div>
-          ))}
+          {/* Bottom decoration */}
+          <div className="absolute bottom-2 right-2 h-1.5 w-1.5 rotate-45 border border-[#C5A15C]/40" />
+          <div className="absolute bottom-2 left-2 h-1.5 w-1.5 rotate-45 border border-[#C5A15C]/40" />
         </div>
+      </div>
+    </div>
+  ))}
+</div>
 
         {/* Wedding date */}
         <div className="mt-12 text-center md:mt-16">

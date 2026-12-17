@@ -10,8 +10,6 @@ import {
   Camera,
 } from "lucide-react";
 
-
-
 const galleryImages = [
   { src: "/images/gallery-1.PNG", alt: "Our journey together" },
   { src: "/images/gallery-2.jpeg", alt: "A beautiful memory" },
@@ -68,37 +66,40 @@ const Journey = () => {
 
   const sectionRef = useRef(null);
 
-// Detect when Our Journey section enters the viewport
-useEffect(() => {
-  const observer = new IntersectionObserver(
-    ([entry]) => {
-      setIsVisible(entry.isIntersecting);
-    },
-    {
-      threshold: 0.3,
-    }
-  );
+  // Detect when Our Journey section enters the viewport
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        setIsVisible(entry.isIntersecting);
+      },
+      {
+        threshold: 0.3,
+      },
+    );
 
-  const section = sectionRef.current;
+    const section = sectionRef.current;
 
-  if (section) observer.observe(section);
+    if (section) observer.observe(section);
 
-  return () => observer.disconnect();
-}, []);
+    return () => observer.disconnect();
+  }, []);
 
-// Auto Slide only when section is visible
-useEffect(() => {
-  if (!isVisible || galleryImages.length <= 1 || isPaused) return;
+  // Auto Slide only when section is visible
+  useEffect(() => {
+    if (!isVisible || galleryImages.length <= 1 || isPaused) return;
 
-  const interval = setInterval(() => {
-    setActiveImage((prev) => (prev + 1) % galleryImages.length);
-  }, 5000);
+    const interval = setInterval(() => {
+      setActiveImage((prev) => (prev + 1) % galleryImages.length);
+    }, 5000);
 
-  return () => clearInterval(interval);
-}, [isVisible, isPaused]);
+    return () => clearInterval(interval);
+  }, [isVisible, isPaused]);
 
   return (
-    <section ref={sectionRef} className="relative overflow-hidden bg-[#FFF8ED] px-5 py-16 md:px-8 md:py-28">
+    <section
+      ref={sectionRef}
+      className="relative overflow-hidden bg-[#FFF8ED] px-5 py-16 md:px-8 md:py-28"
+    >
       {/* Decorative Background */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
         <span className="absolute left-[8%] top-[12%] text-3xl text-[#C5A15C]/30">
@@ -152,13 +153,13 @@ useEffect(() => {
         <div className="relative">
           <div className="relative overflow-hidden rounded-2xl border border-[#C5A15C]/60 bg-[#E8D5A3] p-2 shadow-[0_25px_70px_rgba(75,16,34,0.15)] md:p-3">
             <div
-  className="relative aspect-[4/5] overflow-hidden rounded-xl bg-[#64172D] sm:aspect-[4/3] md:aspect-[16/8] touch-pan-y select-none"
-  onTouchStart={handleTouchStart}
-  onTouchMove={handleTouchMove}
-  onTouchEnd={handleTouchEnd}
-  onMouseEnter={() => setIsPaused(true)}
-  onMouseLeave={() => setIsPaused(false)}
->
+              className="relative aspect-[4/5] overflow-hidden rounded-xl bg-[#64172D] sm:aspect-[4/3] md:aspect-[16/8] touch-pan-y select-none"
+              onTouchStart={handleTouchStart}
+              onTouchMove={handleTouchMove}
+              onTouchEnd={handleTouchEnd}
+              onMouseEnter={() => setIsPaused(true)}
+              onMouseLeave={() => setIsPaused(false)}
+            >
               {galleryImages.length > 0 ? (
                 galleryImages.map((image, index) => (
                   <img
