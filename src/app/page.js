@@ -77,12 +77,12 @@ const page = () => {
         </div>
 
         {/* Eyebrow */}
-        <p className="mb-5 font-body text-[9px] font-semibold uppercase tracking-[0.45em] text-[#A47D38] md:text-[10px]">
+        <p className="mb-5 font-body text-[9px] font-semibold uppercase tracking-[0.15em] text-[#A47D38] md:text-[10px]">
           A Celebration of Love & Togetherness
         </p>
 
         {/* Main invitation */}
-        <p className="mx-auto max-w-2xl font-heading text-sm leading-8 text-[#705C53] md:text-lg md:leading-9">
+        <p className="mx-auto max-w-2xl font-heading text-sm italic leading-8 text-[#705C53] md:text-lg md:leading-9">
           With immense joy and heartfelt blessings, we are delighted
           to welcome you to the wedding celebration of
         </p>

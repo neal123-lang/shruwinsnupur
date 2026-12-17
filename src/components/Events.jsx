@@ -24,7 +24,7 @@ const events = [
     time: "04:15 PM onwards",
     venue: "Agrasen Foundation",
     icon: Music2,
-    video: "/video/mehendi.mp4",
+    video: "/video/sangeet.mp4",
   },
   {
     number: "02",
@@ -115,11 +115,11 @@ const Events = () => {
             <div className="h-px w-16 bg-[#C5A15C]/50" />
           </div>
 
-          <p className="mx-auto max-w-2xl font-body text-sm leading-7 text-[#E8D5A3]/80 md:text-base">
+          {/* <p className="mx-auto max-w-2xl font-body text-sm leading-7 text-[#E8D5A3]/80 md:text-base">
             Four beautiful celebrations, countless precious memories,
             and one journey towards forever. We would be delighted
             to have you share these special moments with us.
-          </p>
+          </p> */}
         </div>
 
         {/* Events grid */}
@@ -143,7 +143,7 @@ const Events = () => {
                   <div className="px-5 pb-6 pt-8 md:px-8 md:pb-8 md:pt-9">
 
                     {/* Event number and icon */}
-                    <div className="mb-6 flex items-center justify-between">
+                    {/* <div className="mb-6 flex items-center justify-between">
 
                       <span className="font-heading text-xs tracking-[0.3em] text-[#A47D38]">
                         CELEBRATION {event.number}
@@ -155,7 +155,7 @@ const Events = () => {
                           className="text-[#8E263E] transition-colors duration-500 group-hover:text-[#D8B66A]"
                         />
                       </div>
-                    </div>
+                    </div> */}
 
                     {/* Date */}
                     <div className="mb-6 flex items-center gap-5">
@@ -195,12 +195,12 @@ const Events = () => {
                     </div>
 
                     {/* Description */}
-                    <p className="min-h-[88px] font-body text-sm leading-7 text-[#6F5C53]">
+                    {/* <p className="min-h-[88px] font-body text-sm leading-7 text-[#6F5C53]">
                       {event.description}
-                    </p>
+                    </p> */}
 
                     {/* Location and time */}
-                    <div className="mt-6 border-y border-[#C5A15C]/25 py-4">
+                    <div className="mt-3 py-2">
 
                       <div className="flex items-center justify-center gap-2 text-center">
                         <Sparkles size={12} className="shrink-0 text-[#A47D38]" />
@@ -231,14 +231,14 @@ const Events = () => {
                         </video>
 
                         {/* Video overlay */}
-                        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#260B12]/25 via-transparent to-transparent" />
+                        {/* <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#260B12]/25 via-transparent to-transparent" />
 
                         <div className="pointer-events-none absolute bottom-3 left-4 flex items-center gap-2">
                           <span className="h-1.5 w-1.5 rounded-full bg-[#D8B66A] shadow-[0_0_8px_#D8B66A]" />
                           <span className="font-body text-[8px] font-semibold uppercase tracking-[0.25em] text-white">
                             A Glimpse of the Celebration
                           </span>
-                        </div>
+                        </div> */}
                       </div>
                     </div>
 
