@@ -1,4 +1,3 @@
-
 "use client";
 
 import {
@@ -72,7 +71,6 @@ const events = [
 const Events = () => {
   return (
     <section className="relative isolate overflow-hidden bg-[#4B1022] px-5 py-20 md:px-8 md:py-28">
-
       {/* Background decoration */}
       <div className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(197,161,92,0.15),_transparent_60%)]" />
@@ -87,10 +85,8 @@ const Events = () => {
       </div>
 
       <div className="relative mx-auto max-w-6xl">
-
         {/* Section heading */}
         <div className="mb-14 text-center md:mb-20">
-
           <div className="mb-6 flex items-center justify-center gap-3">
             <div className="h-px w-12 bg-gradient-to-r from-transparent to-[#C5A15C]" />
             <Sparkles size={17} className="text-[#D8B66A]" />
@@ -124,7 +120,6 @@ const Events = () => {
 
         {/* Events grid */}
         <div className="grid grid-cols-1 gap-7 md:grid-cols-2 md:gap-8">
-
           {events.map((event) => {
             const EventIcon = event.icon;
 
@@ -133,15 +128,12 @@ const Events = () => {
                 key={event.number}
                 className="group relative overflow-hidden rounded-xl border border-[#C5A15C]/40 bg-[#FFF8ED] p-2 shadow-[0_20px_55px_rgba(0,0,0,0.18)] transition-all duration-500 hover:-translate-y-2 hover:border-[#D8B66A]/80 hover:shadow-[0_25px_65px_rgba(0,0,0,0.3)]"
               >
-
                 {/* Inner border */}
                 <div className="relative h-full overflow-hidden rounded-lg border border-[#C5A15C]/30">
-
                   {/* Top gold detail */}
                   <div className="h-1 bg-gradient-to-r from-[#64172D] via-[#D8B66A] to-[#64172D]" />
 
                   <div className="px-5 pb-6 pt-8 md:px-8 md:pb-8 md:pt-9">
-
                     {/* Event number and icon */}
                     {/* <div className="mb-6 flex items-center justify-between">
 
@@ -159,7 +151,6 @@ const Events = () => {
 
                     {/* Date */}
                     <div className="mb-6 flex items-center gap-5">
-
                       <div className="flex h-[94px] w-[82px] shrink-0 flex-col items-center justify-center border border-[#C5A15C]/60 bg-gradient-to-b from-[#FFF8ED] to-[#F3E8D4] shadow-[0_5px_18px_rgba(100,23,45,0.06)]">
                         <span className="font-heading text-4xl font-semibold leading-none text-[#64172D]">
                           {event.date}
@@ -201,9 +192,11 @@ const Events = () => {
 
                     {/* Location and time */}
                     <div className="mt-3 py-2">
-
                       <div className="flex items-center justify-center gap-2 text-center">
-                        <Sparkles size={12} className="shrink-0 text-[#A47D38]" />
+                        <Sparkles
+                          size={12}
+                          className="shrink-0 text-[#A47D38]"
+                        />
                         <span className="font-body text-[14px] tracking-wide text-[#75645D]">
                           {event.venue}
                         </span>
@@ -216,8 +209,7 @@ const Events = () => {
 
                     {/* Video */}
                     <div className="relative mt-6 overflow-hidden rounded-lg border border-[#C5A15C]/50 bg-[#4B1022] p-1.5">
-
-                      <div className="relative aspect-[16/9] overflow-hidden rounded-md">
+                      <div className="relative aspect-16/25 overflow-hidden rounded-md">
                         <video
                           className="h-full w-full object-cover"
                           muted
@@ -241,21 +233,16 @@ const Events = () => {
                         </div> */}
                       </div>
                     </div>
-
                   </div>
 
                   {/* Bottom decorative corners */}
                   <div className="pointer-events-none absolute bottom-3 left-3 h-3 w-3 border-b border-l border-[#C5A15C]/50" />
                   <div className="pointer-events-none absolute bottom-3 right-3 h-3 w-3 border-b border-r border-[#C5A15C]/50" />
-
                 </div>
               </article>
             );
           })}
-
         </div>
-
-        
 
         {/* Bottom ornament */}
         <div className="mt-12 flex items-center justify-center gap-3">
@@ -263,7 +250,6 @@ const Events = () => {
           <Sparkles size={13} className="text-[#D8B66A]" />
           <div className="h-px w-12 bg-gradient-to-l from-transparent to-[#C5A15C]" />
         </div>
-
       </div>
     </section>
   );
