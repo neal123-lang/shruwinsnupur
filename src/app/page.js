@@ -90,7 +90,7 @@ const page = () => {
         {/* Couple names */}
         <div className="my-8 md:my-10">
 
-          <h2 className="font-calligraphy text-5xl leading-tight text-[#64172D] md:text-7xl lg:text-8xl">
+          <h2 className="font-body text-2xl leading-tight text-[#64172D] md:text-7xl lg:text-8xl">
             Nupur Parekh
           </h2>
 
@@ -102,14 +102,14 @@ const page = () => {
             <div className="h-px w-12 bg-[#C5A15C]/60 md:w-20" />
           </div>
 
-          <h2 className="font-calligraphy text-5xl leading-tight text-[#64172D] md:text-7xl lg:text-8xl">
+          <h2 className="font-body text-2xl leading-tight text-[#64172D] md:text-7xl lg:text-8xl">
             Shruvin Shah
           </h2>
 
         </div>
 
         {/* Decorative divider */}
-        <div className="my-8 flex items-center justify-center gap-3">
+        {/* <div className="my-8 flex items-center justify-center gap-3">
           <div className="h-px w-10 bg-[#C5A15C]/50" />
           <svg
             viewBox="0 0 24 24"
@@ -119,25 +119,25 @@ const page = () => {
             <path d="M12 21s-9-5.8-9-12.1A5.1 5.1 0 0 1 12 5.8a5.1 5.1 0 0 1 9 3.1C21 15.2 12 21 12 21Z" />
           </svg>
           <div className="h-px w-10 bg-[#C5A15C]/50" />
-        </div>
+        </div> */}
 
         {/* Closing message */}
-        <p className="mx-auto max-w-xl font-heading text-sm italic leading-8 text-[#705C53] md:text-base md:leading-9">
+        {/* <p className="mx-auto max-w-xl font-heading text-sm italic leading-8 text-[#705C53] md:text-base md:leading-9">
           As they begin their beautiful journey together in faith and love,
           we are grateful for your presence, blessings and warm wishes.
           May this celebration be filled with unforgettable memories
           and moments to cherish forever.
-        </p>
+        </p> */}
 
         {/* Signature */}
-        <div className="mt-10">
+        {/* <div className="mt-10">
           <p className="font-calligraphy text-3xl text-[#8E263E] md:text-4xl">
             With love &amp; gratitude
           </p>
-        </div>
+        </div> */}
 
         {/* Bottom ornament */}
-        <div className="mt-10 flex items-center justify-center gap-4">
+        {/* <div className="mt-10 flex items-center justify-center gap-4">
           <div className="h-px w-12 bg-gradient-to-r from-transparent to-[#C5A15C] md:w-20" />
           <svg
             viewBox="0 0 40 20"
@@ -152,7 +152,7 @@ const page = () => {
             <circle cx="20" cy="10" r="2" fill="currentColor" />
           </svg>
           <div className="h-px w-12 bg-gradient-to-l from-transparent to-[#C5A15C] md:w-20" />
-        </div>
+        </div> */}
 
       </div>
     </div>

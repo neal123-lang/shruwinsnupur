@@ -154,7 +154,7 @@ export default function Counter() {
 </div>
 
         {/* Wedding date */}
-        <div className="mt-12 text-center md:mt-16">
+        {/* <div className="mt-12 text-center md:mt-16">
           <div className="inline-flex flex-col items-center">
 
             <p className="mb-3 font-body text-[9px] uppercase tracking-[0.4em] text-[#C5A15C]/80">
@@ -179,7 +179,7 @@ export default function Counter() {
               Forever starts here
             </p>
           </div>
-        </div>
+        </div> */}
 
         {/* Bottom ornament */}
         <div className="mt-12 flex items-center justify-center gap-3 opacity-70">

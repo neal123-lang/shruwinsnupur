@@ -21,11 +21,11 @@ const Venue = () => {
         {/* Header */}
         <div className="mb-12 text-center md:mb-16">
 
-          <div className="mb-5 flex items-center justify-center gap-3">
+          {/* <div className="mb-5 flex items-center justify-center gap-3">
             <div className="h-px w-10 bg-gradient-to-r from-transparent to-[#C5A15C]" />
             <Sparkles size={17} className="text-[#C5A15C]" />
             <div className="h-px w-10 bg-gradient-to-l from-transparent to-[#C5A15C]" />
-          </div>
+          </div> */}
 
           <div className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-full border border-[#C5A15C]/50 bg-[#C5A15C]/10 shadow-[0_5px_25px_rgba(100,23,45,0.08)]">
             <MapPin size={23} className="text-[#64172D]" />
@@ -35,9 +35,9 @@ const Venue = () => {
             Join Us at Our Celebration
           </p>
 
-          <h2 className="font-calligraphy text-5xl text-[#64172D] md:text-7xl">
+          {/* <h2 className="font-calligraphy text-5xl text-[#64172D] md:text-7xl">
             The Venue
-          </h2>
+          </h2> */}
 
           <div className="my-6 flex items-center justify-center gap-4">
             <div className="h-px w-16 bg-[#C5A15C]/60" />
@@ -71,9 +71,9 @@ const Venue = () => {
 
                 <div className="relative">
 
-                  <div className="mx-auto mb-7 flex h-16 w-16 items-center justify-center rounded-full border border-[#D8B66A]/50 bg-[#D8B66A]/10">
+                  {/* <div className="mx-auto mb-7 flex h-16 w-16 items-center justify-center rounded-full border border-[#D8B66A]/50 bg-[#D8B66A]/10">
                     <MapPin size={27} className="text-[#E8D5A3]" />
-                  </div>
+                  </div> */}
 
                   <p className="mb-4 font-body text-[9px] font-semibold uppercase tracking-[0.4em] text-[#D8B66A]">
                     Our Wedding Destination

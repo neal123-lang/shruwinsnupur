@@ -16,7 +16,7 @@ const events = [
     date: "27",
     month: "FEBRUARY",
     year: "2027",
-    title: "Night of Love & Celebration",
+    title: "Raas, Raag & Raat",
     subtitle: "Chunri & Sangeet",
     description:
       "An evening of music, dance and vibrant Mehendi festivities as we come together to celebrate love, laughter and the joy of upcoming wedding celebrations.",
@@ -30,12 +30,13 @@ const events = [
     date: "28",
     month: "FEBRUARY",
     year: "2027",
-    title: "Rang, Phool & Pyaar",
+    title: "Haldi, Hasi & Hungama",
     subtitle: "The Haldi Ceremony",
     description:
       "A joyful gathering of loved ones, filled with the warmth of Haldi, heartfelt blessings and beautiful moments as we prepare to celebrate the wedding.",
     time: "09:00 AM onwards",
     venue: "Kautilya Royal",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=Kautilya+Royal",
     icon: Flower2,
     video: "/video/haldi.mp4",
   },
@@ -44,28 +45,19 @@ const events = [
     date: "28",
     month: "FEBRUARY",
     year: "2027",
-    title: "Baraat & Varmala",
+    title: "Shaadi, Shagun & Sindoor",
     subtitle: "The Wedding Celebration",
     description:
       "A grand celebration of two families coming together, filled with music, traditions, heartfelt blessings and the beautiful moment of exchanging garlands.",
-    time: "07:15 PM onwards",
+    time: "05:00 PM onwards",
+    schedule: [
+      { label: "Jaan Welcome", time: "05:00 PM" },
+      { label: "Hasta Melaap", time: "06:30 PM" },
+    ],
     venue: "Agrasen Foundation",
     icon: Gem,
     video: "/video/wedding.mp4",
   },
-  // {
-  //   number: "04",
-  //   date: "29",
-  //   month: "JANUARY",
-  //   year: "2027",
-  //   title: "Pheras",
-  //   subtitle: "The Sacred Beginning",
-  //   description:
-  //     "A beautiful union of two souls as we take our sacred vows, promising a lifetime of love, companionship and togetherness.",
-  //   time: "11:30 PM onwards",
-  //   icon: Crown,
-  //   video: "/video/wedding.mp4",
-  // },
 ];
 
 const Events = () => {
@@ -87,19 +79,19 @@ const Events = () => {
       <div className="relative mx-auto max-w-6xl">
         {/* Section heading */}
         <div className="mb-14 text-center md:mb-20">
-          <div className="mb-6 flex items-center justify-center gap-3">
+          {/* <div className="mb-6 flex items-center justify-center gap-3">
             <div className="h-px w-12 bg-gradient-to-r from-transparent to-[#C5A15C]" />
             <Sparkles size={17} className="text-[#D8B66A]" />
             <div className="h-px w-12 bg-gradient-to-l from-transparent to-[#C5A15C]" />
-          </div>
+          </div> */}
 
           <div className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-full border border-[#C5A15C]/40 bg-[#C5A15C]/10">
             <PartyPopper size={25} className="text-[#D8B66A]" />
           </div>
 
-          <p className="mb-3 font-body text-[10px] font-semibold uppercase tracking-[0.4em] text-[#D8B66A]">
+          {/* <p className="mb-3 font-body text-[10px] font-semibold uppercase tracking-[0.4em] text-[#D8B66A]">
             Moments to Cherish
-          </p>
+          </p> */}
 
           <h2 className="font-calligraphy text-5xl text-[#FFF8ED] md:text-7xl lg:text-8xl">
             Our Celebrations
@@ -164,11 +156,11 @@ const Events = () => {
                       </div>
 
                       <div className="min-w-0">
-                        <p className="mb-2 font-body text-[9px] font-semibold uppercase tracking-[0.25em] text-[#A47D38]">
+                        <p className="mb-2 font-body text-[10px] font-semibold uppercase tracking-[0.25em] text-[#A47D38]">
                           {event.subtitle}
                         </p>
 
-                        <h3 className="font-heading text-2xl font-semibold leading-tight text-[#64172D] md:text-3xl">
+                        <h3 className="font-heading text-xl font-semibold leading-tight text-[#64172D] md:text-3xl">
                           {event.title}
                         </h3>
                       </div>
@@ -190,21 +182,51 @@ const Events = () => {
                       {event.description}
                     </p> */}
 
-                    {/* Location and time */}
-                    <div className="mt-3 py-2">
+                    {/* Location and Ceremony Schedule */}
+                    <div className="mt-3 py-3 text-center">
                       <div className="flex items-center justify-center gap-2 text-center">
                         <Sparkles
                           size={12}
                           className="shrink-0 text-[#A47D38]"
                         />
-                        <span className="font-body text-[14px] tracking-wide text-[#75645D]">
+                        <span className="font-body mb-2 text-[14px] tracking-wide text-[#75645D]">
                           {event.venue}
                         </span>
                       </div>
+                      {event.mapUrl && (
+                        <a
+                          href={event.mapUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex my-2 justify-center items-center gap-1.5 font-body text-[9px] font-semibold uppercase tracking-[0.15em] text-[#A47D38] underline decoration-[#C5A15C]/50 underline-offset-4 transition-colors duration-300 hover:text-[#64172D]"
+                        >
+                          View Location on Google Maps
+                          <span>↗</span>
+                        </a>
+                      )}
 
-                      <p className="mt-3 text-center font-body text-xs font-bold uppercase tracking-[0.2em] text-[#64172D]">
-                        {event.time}
-                      </p>
+                      {event.schedule ? (
+                        <div className="mt-5 space-y-3">
+                          {event.schedule.map((item, index) => (
+                            <div
+                              key={index}
+                              className="flex items-center justify-between gap-4 border-b border-[#C5A15C]/25 px-3 pb-3"
+                            >
+                              <span className="font-body text-[10px] font-semibold uppercase tracking-wider text-[#75645D]">
+                                {item.label}
+                              </span>
+
+                              <span className="font-body text-xs font-bold tracking-wider text-[#64172D]">
+                                {item.time}
+                              </span>
+                            </div>
+                          ))}
+                        </div>
+                      ) : (
+                        <p className="mt-3 text-center font-body text-xs font-bold uppercase tracking-[0.2em] text-[#64172D]">
+                          {event.time}
+                        </p>
+                      )}
                     </div>
 
                     {/* Video */}

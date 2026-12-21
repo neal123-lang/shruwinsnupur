@@ -578,151 +578,93 @@ export default function ScratchReveal() {
         </p>
 
         {/* Golden Heart Reveal */}
-        <div className="relative mx-auto mt-14 flex aspect-square w-[min(85vw,360px)] items-center justify-center">
+        
+{/* Red Tap-to-Reveal Box */}
+<div className="relative mx-auto mt-14 flex aspect-square w-[min(85vw,360px)] items-center justify-center">
 
-          {/* Ambient glow */}
-          <div className="absolute inset-[15%] rounded-full bg-[#C5A15C]/25 blur-[65px]" />
+  {/* Ambient glow */}
+  <div className="absolute inset-[15%] rounded-full bg-[#8E263E]/20 blur-[65px]" />
 
-          {/* Decorative rings */}
-          <div className="absolute inset-[8%] rounded-full border border-[#C5A15C]/30" />
-          <div className="absolute inset-[13%] rounded-full border border-dashed border-[#C5A15C]/35" />
+  {/* Decorative rings */}
+  <div className="absolute inset-[8%] rounded-full border border-[#C5A15C]/30" />
+  <div className="absolute inset-[13%] rounded-full border border-dashed border-[#C5A15C]/35" />
 
-          {!revealed && (
-            <button
-              type="button"
-              onClick={handleReveal}
-              aria-label="Tap the golden heart to reveal your wedding invitation"
-              className="group relative z-20 flex h-full w-full items-center justify-center rounded-full outline-none focus-visible:ring-2 focus-visible:ring-[#C5A15C] focus-visible:ring-offset-4"
-            >
-              <div className="relative flex items-center justify-center transition-transform duration-500 ease-out group-hover:scale-110 group-active:scale-95">
+  {!revealed && (
+    <button
+      type="button"
+      onClick={handleReveal}
+      aria-label="Tap to reveal wedding invitation"
+      className="group relative z-20 flex h-[230px] w-[230px] flex-col items-center justify-center overflow-hidden rounded-xl border-[3px] border-[#C5A15C] bg-gradient-to-br from-[#A52A43] via-[#7B142B] to-[#4B1022] shadow-[0_20px_50px_rgba(75,16,34,0.35)] transition-all duration-500 hover:scale-105 hover:shadow-[0_25px_60px_rgba(75,16,34,0.45)] active:scale-95 md:h-[260px] md:w-[260px]"
+    >
+      {/* Inner gold border */}
+      <div className="pointer-events-none absolute inset-2 rounded-lg border border-[#E8D5A3]/50" />
 
-                {/* Heart shadow */}
-                <Heart
-                  size={190}
-                  strokeWidth={1}
-                  fill="#806020"
-                  className="absolute translate-y-4 scale-[1.02] text-[#806020]/30 blur-md md:h-[220px] md:w-[220px]"
-                />
+      {/* Decorative texture */}
+      <div className="pointer-events-none absolute inset-0 opacity-10"
+        style={{
+          backgroundImage: "radial-gradient(#FFF8ED 1px, transparent 1px)",
+          backgroundSize: "12px 12px",
+        }}
+      />
 
-                {/* Golden heart */}
-                <svg
-                  viewBox="0 0 200 180"
-                  className="relative h-[190px] w-[210px] overflow-visible drop-shadow-[0_18px_25px_rgba(128,96,32,0.30)] md:h-[230px] md:w-[250px]"
-                >
-                  <defs>
-                    <linearGradient id="goldHeart" x1="0" y1="0" x2="1" y2="1">
-                      <stop offset="0%" stopColor="#FFF0C2" />
-                      <stop offset="30%" stopColor="#E8D5A3" />
-                      <stop offset="55%" stopColor="#D8B66A" />
-                      <stop offset="80%" stopColor="#B58A3B" />
-                      <stop offset="100%" stopColor="#806020" />
-                    </linearGradient>
+      <Sparkles size={30} className="relative mb-5 text-[#E8D5A3]" />
 
-                    <linearGradient id="heartShine" x1="0" y1="0" x2="1" y2="1">
-                      <stop offset="0%" stopColor="#FFFFFF" stopOpacity=".8" />
-                      <stop offset="100%" stopColor="#FFFFFF" stopOpacity="0" />
-                    </linearGradient>
-                  </defs>
+      <span className="relative font-calligraphy text-4xl text-[#FFF8ED]">
+        A Surprise
+      </span>
 
-                  <path
-                    d="M100 166 C85 151 10 95 10 49 C10 3 65 -8 100 35 C135 -8 190 3 190 49 C190 95 115 151 100 166Z"
-                    fill="url(#goldHeart)"
-                    stroke="#806020"
-                    strokeWidth="2"
-                  />
+      <span className="relative mt-3 text-[9px] font-semibold uppercase tracking-[0.3em] text-[#E8D5A3]">
+        Tap to Reveal
+      </span>
 
-                  <path
-                    d="M100 155 C83 138 23 91 23 51 C23 19 60 6 91 42"
-                    fill="none"
-                    stroke="url(#heartShine)"
-                    strokeWidth="5"
-                    strokeLinecap="round"
-                    opacity=".75"
-                  />
+      <Sparkles size={20} className="absolute bottom-5 right-6 text-[#D8B66A]" />
+      <Sparkles size={16} className="absolute left-6 top-6 text-[#D8B66A]" />
+    </button>
+  )}
 
-                  <path
-                    d="M100 166 C85 151 10 95 10 49 C10 3 65 -8 100 35 C135 -8 190 3 190 49 C190 95 115 151 100 166Z"
-                    fill="none"
-                    stroke="#FFF0C2"
-                    strokeWidth="1.5"
-                    opacity=".8"
-                  />
-                </svg>
+  {/* Invitation Reveal */}
+  {revealed && (
+    <div className="relative z-20 w-full animate-heart-reveal px-3">
+      <div className="relative mx-auto w-[90%] max-w-[310px] rounded-sm border border-[#C5A15C] bg-[#FFF8ED] px-5 py-8 shadow-[0_20px_55px_rgba(75,16,34,0.30)] ring-4 ring-[#D8B66A]/30 md:px-8 md:py-10">
 
-                {/* Heart centre decoration */}
-                <div className="absolute inset-0 flex items-center justify-center pt-2">
-                  <Heart
-                    size={34}
-                    fill="#FFF0C2"
-                    stroke="#A17B3C"
-                    strokeWidth={1}
-                    className="drop-shadow-sm"
-                  />
-                </div>
-              </div>
+        <div className="pointer-events-none absolute inset-1 border border-[#C5A15C]/35" />
 
-              {/* Floating sparkle */}
-              <Sparkles
-                size={28}
-                className="absolute right-[18%] top-[17%] animate-pulse text-[#C5A15C]"
-              />
-              <Sparkles
-                size={20}
-                className="absolute bottom-[25%] left-[15%] animate-pulse text-[#D8B66A]"
-              />
+        <div className="relative">
+          <Sparkles size={19} className="mx-auto mb-3 text-[#C5A15C]" />
 
-              <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-[#C5A15C]/60 bg-[#FFF8ED] px-5 py-2.5 text-[9px] font-bold uppercase tracking-[0.25em] text-[#64172D] shadow-lg transition-colors duration-300 group-hover:bg-[#64172D] group-hover:text-[#FFF8ED]">
-                Tap to Reveal
-              </span>
-            </button>
-          )}
+          <p className="font-calligraphy text-3xl text-[#64172D] md:text-4xl">
+            You&apos;re Invited
+          </p>
 
-          {/* Invitation Reveal */}
-          {revealed && (
-            <div className="relative z-20 w-full animate-heart-reveal px-3">
+          <div className="my-4 flex items-center justify-center gap-2">
+            <span className="h-px w-8 bg-[#C5A15C]" />
+            <Heart size={13} fill="#C5A15C" className="text-[#C5A15C]" />
+            <span className="h-px w-8 bg-[#C5A15C]" />
+          </div>
 
-              <div className="relative mx-auto w-[90%] max-w-[310px] rounded-sm border border-[#C5A15C] bg-[#FFF8ED] px-5 py-8 shadow-[0_20px_55px_rgba(75,16,34,0.30)] ring-4 ring-[#D8B66A]/30 md:px-8 md:py-10">
+          <p className="font-heading text-lg font-semibold tracking-wide text-[#4B1022] md:text-xl">
+            27th &amp; 28th
+          </p>
 
-                <div className="pointer-events-none absolute inset-1 border border-[#C5A15C]/35" />
+          <p className="mt-1 font-heading text-lg font-semibold tracking-wide text-[#4B1022]">
+            February, 2027
+          </p>
 
-                <div className="relative">
-                  <Sparkles
-                    size={19}
-                    className="mx-auto mb-3 text-[#C5A15C]"
-                  />
+          <div className="mx-auto my-4 h-px w-12 bg-[#C5A15C]/70" />
 
-                  <p className="font-calligraphy text-3xl text-[#64172D] md:text-4xl">
-                    You&apos;re Invited
-                  </p>
+          <p className="text-[9px] font-medium uppercase tracking-[0.3em] text-[#A17B3C]">
+            Two Days of Love &amp; Celebration
+          </p>
 
-                  <div className="my-4 flex items-center justify-center gap-2">
-                    <span className="h-px w-8 bg-[#C5A15C]" />
-                    <Heart
-                      size={13}
-                      fill="#C5A15C"
-                      className="text-[#C5A15C]"
-                    />
-                    <span className="h-px w-8 bg-[#C5A15C]" />
-                  </div>
-
-                  <p className="font-heading text-lg font-semibold tracking-wide text-[#4B1022] md:text-xl">
-                    28th February, 2027
-                  </p>
-
-                  <p className="mt-2 font-body text-xs tracking-[0.2em] text-[#8E263E]">
-                    SUNDAY
-                  </p>
-
-                  <div className="mx-auto my-4 h-px w-12 bg-[#C5A15C]/70" />
-
-                  <p className="text-[9px] font-medium uppercase tracking-[0.3em] text-[#A17B3C]">
-                    Save the Date
-                  </p>
-                </div>
-              </div>
-            </div>
-          )}
+          <p className="mt-3 font-body text-[10px] tracking-widest text-[#8E263E]">
+            SAVE THE DATE
+          </p>
         </div>
+      </div>
+    </div>
+  )}
+</div>
+
 
         {/* Instructions */}
         <div className="mt-8 min-h-[75px]">
@@ -734,7 +676,7 @@ export default function ScratchReveal() {
               </p>
 
               <p className="mt-3 font-body text-[10px] tracking-wide text-[#806020]/80 md:text-xs">
-                Tap the golden heart to unveil your invitation
+                Tap the heart to unveil your invitation
               </p>
             </>
           )}

@@ -12,6 +12,7 @@ import {
 
 const galleryImages = [
   { src: "/images/gallery-1.PNG", alt: "Our journey together" },
+  { src: "/images/gallery-5.jpeg", alt: "Our journey together" },
   { src: "/images/gallery-2.jpeg", alt: "A beautiful memory" },
   { src: "/images/gallery-3.jpeg", alt: "Together forever" },
   { src: "/images/gallery-4.jpeg", alt: "A special moment" },
