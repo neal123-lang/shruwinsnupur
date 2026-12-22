@@ -90,7 +90,7 @@ const page = () => {
         {/* Couple names */}
         <div className="my-8 md:my-10">
 
-          <h2 className="font-body text-2xl leading-tight text-[#64172D] md:text-7xl lg:text-8xl">
+          <h2 className="font-berkshire font-normal italic text-2xl leading-tight text-[#64172D] md:text-7xl lg:text-8xl">
             Nupur Parekh
           </h2>
 
@@ -102,7 +102,7 @@ const page = () => {
             <div className="h-px w-12 bg-[#C5A15C]/60 md:w-20" />
           </div>
 
-          <h2 className="font-body text-2xl leading-tight text-[#64172D] md:text-7xl lg:text-8xl">
+          <h2 className="font-berkshire font-normal italic text-2xl leading-tight text-[#64172D] md:text-7xl lg:text-8xl">
             Shruvin Shah
           </h2>
 
@@ -170,7 +170,7 @@ const page = () => {
 
       <Journey />
 
-      <Counter />
+      
 
       {/* <ProgramTimeline /> */}
 
@@ -179,6 +179,8 @@ const page = () => {
       <Events />
 
       <Gifts />
+
+      <Counter />
 
       {/* <Form /> */}
 

@@ -13,6 +13,7 @@
     --font-body: var(--font-tenor), sans-serif;
    --font-heading: var(--font-cormorant);
    --font-script: var(--font-allura);
+   --font-berkshire: var(--font-berkshire);
 }
 
 body {

@@ -20,8 +20,9 @@ const events = [
     subtitle: "Chunri & Sangeet",
     description:
       "An evening of music, dance and vibrant Mehendi festivities as we come together to celebrate love, laughter and the joy of upcoming wedding celebrations.",
-    time: "04:15 PM onwards",
+    time: "06:00 PM onwards",
     venue: "Agrasen Foundation",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=Agrasen+Foundation",
     icon: Music2,
     video: "/video/sangeet.mp4",
   },
@@ -55,6 +56,7 @@ const events = [
       { label: "Hasta Melaap", time: "06:30 PM" },
     ],
     venue: "Agrasen Foundation",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=Agrasen+Foundation",
     icon: Gem,
     video: "/video/wedding.mp4",
   },
@@ -156,11 +158,11 @@ const Events = () => {
                       </div>
 
                       <div className="min-w-0">
-                        <p className="mb-2 font-body text-[10px] font-semibold uppercase tracking-[0.25em] text-[#A47D38]">
+                        <p className="mb-2 font-body text-[13px] font-semibold uppercase tracking-[0.25em] text-[#A47D38]">
                           {event.subtitle}
                         </p>
 
-                        <h3 className="font-heading text-xl font-semibold leading-tight text-[#64172D] md:text-3xl">
+                        <h3 className="font-heading text-[16px] font-semibold leading-tight text-[#64172D] md:text-3xl">
                           {event.title}
                         </h3>
                       </div>

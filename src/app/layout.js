@@ -3,6 +3,7 @@ import {
   Cormorant_Garamond,
   Tenor_Sans,
   Allura,
+  Berkshire_Swash
 } from "next/font/google";
 import "./globals.css";
 import IntroWrapper from "@/components/IntroWrapper";
@@ -19,6 +20,14 @@ const tenorSans = Tenor_Sans({
   subsets: ["latin"],
   weight: ["400"],
   variable: "--font-tenor",
+});
+
+
+const berkshireSwash = Berkshire_Swash({
+  weight: ["400"],
+  subsets: ["latin"],
+  variable: "--font-berkshire",
+  display: "swap",
 });
 
 const cormorantGaramond = Cormorant_Garamond({
@@ -45,6 +54,7 @@ export default function RootLayout({ children }) {
         ${tenorSans.variable}
         ${cormorantGaramond.variable}
         ${allura.variable}
+        ${berkshireSwash.variable}
         h-full antialiased
       `}
     >

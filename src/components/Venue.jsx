@@ -79,7 +79,7 @@ const Venue = () => {
                     Our Wedding Destination
                   </p>
 
-                  <h3 className="font-calligraphy text-4xl leading-tight text-[#FFF8ED] md:text-5xl">
+                  <h3 className="font-calligraphy text-5xl leading-tight text-[#FFF8ED] md:text-5xl">
                     Agrasen Foundation
                   </h3>
 
@@ -93,7 +93,7 @@ const Venue = () => {
                     <div className="h-px w-10 bg-[#D8B66A]/50" />
                   </div>
 
-                  <p className="mx-auto max-w-xs font-body text-sm leading-7 text-[#FFF8ED]/75">
+                  <p className="mx-auto max-w-xs font-heading italic text-md leading-7 text-[#FFF8ED]/75">
                      Club O7 Rd, Shela, Ahmedabad, Gujarat 380057
                   </p>
 
