@@ -1,65 +1,128 @@
+
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 
-const PETAL_COUNT = 8;
+const ROSE_COUNT = 36;
 
-const randomBetween = (min, max) => Math.random() * (max - min) + min;
+const randomBetween = (min, max) =>
+  Math.random() * (max - min) + min;
 
-const createPetal = () => ({
-  id: Math.random(),
-  left: randomBetween(0, 100),         // vw
-  size: randomBetween(12, 22),          // px
-  duration: randomBetween(14, 22),       // seconds to fall
-  delay: randomBetween(0, 12),          // seconds before start
-  sway: randomBetween(30, 80),          // px left-right sway
-  rotate: randomBetween(0, 360),        // initial rotation
-  opacity: randomBetween(0.6, 1),
-});
+const createRose = (index) => {
+  const fromLeft = index % 2 === 0;
+
+  return {
+    id: index,
+    side: fromLeft ? "left" : "right",
+    top: randomBetween(15, 85),
+    size: randomBetween(12, 22),
+    duration: randomBetween(2.5, 4.5),
+    delay: randomBetween(0, 0.8),
+    travel: randomBetween(250, 650),
+    fall: randomBetween(-180, 220),
+    rotate: randomBetween(-180, 180),
+    opacity: randomBetween(0.8, 1),
+    flower: Math.random() > 0.5 ? "🌹" : "🌸",
+  };
+};
 
 export default function RosePetals() {
-    const [petals, setPetals] = useState([]);
+  // Generate roses once when the component mounts
+  const [roses] = useState(() =>
+    Array.from({ length: ROSE_COUNT }, (_, i) => createRose(i))
+  );
 
-  useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect
-    setPetals(Array.from({ length: PETAL_COUNT }, (_, i) => createPetal(i)));
-  }, []);
-
-  
   return (
     <>
-      <div className="pointer-events-none fixed inset-0 z-50 overflow-hidden">
-        {petals.map((petal) => (
+      <div className="pointer-events-none fixed inset-0 z-[100] overflow-hidden">
+        {roses.map((rose) => (
           <div
-            key={petal.id}
-            className="absolute top-[-40px]"
+            key={rose.id}
+            className="rose-confetti absolute flex items-center justify-center"
             style={{
-              left: `${petal.left}vw`,
-              animation: `petalFall ${petal.duration}s ${petal.delay}s linear infinite`,
-              fontSize: `${petal.size}px`,
-              opacity: petal.opacity,
-              transform: `rotate(${petal.rotate}deg)`,
+              left:
+                rose.side === "left"
+                  ? "-45px"
+                  : "calc(100% + 45px)",
+              top: `${rose.top}%`,
+              fontSize: `${rose.size}px`,
+              opacity: rose.opacity,
+              animationDuration: `${rose.duration}s`,
+              animationDelay: `${rose.delay}s`,
+              "--rose-travel": `${
+                rose.side === "left"
+                  ? rose.travel
+                  : -rose.travel
+              }px`,
+              "--rose-fall": `${rose.fall}px`,
+              "--rose-rotation": `${rose.rotate}deg`,
             }}
           >
-            🌹 🌸
+            {rose.flower}
           </div>
         ))}
       </div>
 
-      <style>{`
-        @keyframes petalFall {
+      <style jsx>{`
+        @keyframes roseConfetti {
           0% {
-            transform: translateY(-40px) translateX(0px) rotate(0deg);
             opacity: 0;
+            transform: translate3d(0, 0, 0)
+              rotate(var(--rose-rotation)) scale(0.3);
           }
-          10% {
+
+          12% {
             opacity: 1;
           }
-          90% {
+
+          45% {
             opacity: 1;
+            transform: translate3d(
+                calc(var(--rose-travel) * 0.65),
+                calc(var(--rose-fall) * 0.4),
+                0
+              )
+              rotate(calc(var(--rose-rotation) + 180deg))
+              scale(1.15);
           }
+
+          75% {
+            opacity: 1;
+            transform: translate3d(
+                calc(var(--rose-travel) * 0.9),
+                calc(var(--rose-fall) * 0.8),
+                0
+              )
+              rotate(calc(var(--rose-rotation) + 360deg))
+              scale(0.95);
+          }
+
           100% {
-            transform: translateY(100vh) translateX(var(--sway, 50px)) rotate(360deg);
+            opacity: 0;
+            transform: translate3d(
+                var(--rose-travel),
+                var(--rose-fall),
+                0
+              )
+              rotate(calc(var(--rose-rotation) + 540deg))
+              scale(0.65);
+          }
+        }
+
+        .rose-confetti {
+          animation-name: roseConfetti;
+          animation-timing-function: cubic-bezier(0.15, 0.65, 0.35, 1);
+          animation-fill-mode: both;
+          will-change: transform, opacity;
+          white-space: nowrap;
+          filter: drop-shadow(
+            0 3px 5px rgba(75, 16, 34, 0.2)
+          );
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .rose-confetti {
+            animation: none;
             opacity: 0;
           }
         }

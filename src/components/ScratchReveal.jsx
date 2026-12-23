@@ -1,4 +1,3 @@
-
 // // "use client";
 
 // // import { useState } from "react";
@@ -482,8 +481,6 @@
 // //   );
 // // }
 
-
-
 // "use client";
 
 // import { useState } from "react";
@@ -578,7 +575,7 @@
 //         </p>
 
 //         {/* Golden Heart Reveal */}
-        
+
 // {/* Red Tap-to-Reveal Box */}
 // <div className="relative mx-auto mt-14 flex aspect-square w-[min(85vw,360px)] items-center justify-center">
 
@@ -665,7 +662,6 @@
 //   )}
 // </div>
 
-
 //         {/* Instructions */}
 //         <div className="mt-8 min-h-[75px]">
 
@@ -738,108 +734,467 @@
 //   );
 // }
 
+// "use client";
 
+// import { useState } from "react";
+// import {
+//   Heart,
+//   Sparkles,
+//   RotateCcw,
+//   Flower2,
+// } from "lucide-react";
+// import confetti from "canvas-confetti";
+
+// export default function ScratchReveal() {
+//   const [revealed, setRevealed] = useState(false);
+
+//   const weddingColors = [
+//     "#64172D",
+//     "#8E263E",
+//     "#C5A15C",
+//     "#E8D5A3",
+//     "#FFF8ED",
+//   ];
+
+//   const roseShape = confetti.shapeFromText({
+//   text: "🌹",
+//   scalar: 2,
+// });
+
+// const handleReveal = () => {
+//   if (revealed) return;
+
+//   setRevealed(true);
+
+//   const roseConfetti = {
+//     shapes: ["circle", "square", roseShape],
+//     scalar: 1.4,
+//     colors: [
+//       "#64172D",
+//       "#8E263E",
+//       "#C5A15C",
+//       "#E8D5A3",
+//       "#FFF8ED",
+//     ],
+//   };
+
+//   // Grand celebration
+//   confetti({
+//     ...roseConfetti,
+//     particleCount: 150,
+//     spread: 110,
+//     startVelocity: 38,
+//     gravity: 0.9,
+//     ticks: 220,
+//     origin: { x: 0.5, y: 0.55 },
+//   });
+
+//   // Romantic rose showers from both sides
+//   setTimeout(() => {
+//     confetti({
+//       ...roseConfetti,
+//       particleCount: 65,
+//       angle: 60,
+//       spread: 75,
+//       startVelocity: 35,
+//       origin: { x: 0, y: 0.65 },
+//     });
+
+//     confetti({
+//       ...roseConfetti,
+//       particleCount: 65,
+//       angle: 120,
+//       spread: 75,
+//       startVelocity: 35,
+//       origin: { x: 1, y: 0.65 },
+//     });
+//   }, 250);
+
+//   // Final romantic shower
+//   setTimeout(() => {
+//     confetti({
+//       ...roseConfetti,
+//       particleCount: 100,
+//       spread: 150,
+//       startVelocity: 25,
+//       gravity: 0.75,
+//       ticks: 260,
+//       origin: { x: 0.5, y: 0.6 },
+//     });
+//   }, 650);
+// };
+
+//   const resetReveal = () => setRevealed(false);
+
+//   return (
+//     <section className="relative isolate overflow-hidden bg-[#FFF8ED] py-24 md:px-8 md:py-32">
+
+//       {/* Background atmosphere */}
+//       <div className="pointer-events-none absolute inset-0 overflow-hidden">
+
+//         <div className="absolute -left-40 top-0 h-96 w-96 rounded-full bg-[#C5A15C]/15 blur-[120px]" />
+
+//         <div className="absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-[#64172D]/10 blur-[120px]" />
+
+//         <div
+//           className="absolute inset-0 opacity-[0.035]"
+//           style={{
+//             backgroundImage:
+//               "radial-gradient(#806020 0.7px, transparent 0.7px)",
+//             backgroundSize: "20px 20px",
+//           }}
+//         />
+
+//         <span className="absolute left-[8%] top-[15%] font-serif text-4xl text-[#C5A15C]/40">
+//           ✦
+//         </span>
+
+//         <span className="absolute right-[10%] top-[22%] font-serif text-3xl text-[#C5A15C]/40">
+//           ✧
+//         </span>
+
+//         <span className="absolute bottom-[15%] left-[12%] font-serif text-3xl text-[#C5A15C]/40">
+//           ✧
+//         </span>
+
+//         <span className="absolute bottom-[12%] right-[12%] font-serif text-4xl text-[#C5A15C]/40">
+//           ✦
+//         </span>
+//       </div>
+
+//       {/* Main content */}
+//       <div className="relative z-10 mx-auto max-w-5xl text-center">
+
+//         {/* Eyebrow */}
+//         <div className="mb-5 flex items-center justify-center gap-4">
+//           <span className="h-px w-12 bg-gradient-to-r from-transparent to-[#C5A15C]" />
+
+//           <span className="font-body text-[9px] font-semibold uppercase tracking-[0.42em] text-[#A17B3C] md:text-[10px]">
+//             A Celebration of Love
+//           </span>
+
+//           <span className="h-px w-12 bg-gradient-to-l from-transparent to-[#C5A15C]" />
+//         </div>
+
+//         {/* Heading */}
+//         <h2 className="font-calligraphy text-5xl leading-tight text-[#64172D] md:text-7xl">
+//           A Little Surprise
+//         </h2>
+
+//         <div className="my-6 flex items-center justify-center gap-3">
+//           <span className="h-px w-12 bg-[#C5A15C]/60 md:w-20" />
+
+//           <Heart
+//             size={16}
+//             fill="#C5A15C"
+//             className="text-[#C5A15C]"
+//           />
+
+//           <span className="h-px w-12 bg-[#C5A15C]/60 md:w-20" />
+//         </div>
+
+//         <p className="font-body text-[10px] font-medium uppercase tracking-[0.32em] text-[#64172D]/65 md:text-xs">
+//           An invitation wrapped in love
+//         </p>
+
+//         {/* Invitation stage */}
+//         <div className="relative mx-auto mt-14 flex min-h-[390px] w-full max-w-[390px] items-center justify-center md:mt-16 md:min-h-[440px]">
+
+//           {/* Ambient glow */}
+//           <div className="absolute inset-[10%] rounded-full bg-[#C5A15C]/20 blur-[65px]" />
+
+//           {/* Decorative outer rings */}
+//           <div className="absolute inset-[3%] rounded-full border border-[#C5A15C]/25" />
+
+//           <div className="absolute inset-[7%] rounded-full border border-dashed border-[#C5A15C]/35" />
+
+//           {/* Invitation card revealed underneath */}
+//           <div
+//             className={`relative z-10 w-[84%] max-w-[320px] transition-all duration-1000 ${
+//               revealed
+//                 ? "scale-100 opacity-100"
+//                 : "pointer-events-none scale-75 opacity-0"
+//             }`}
+//           >
+//             <div className="relative overflow-hidden border border-[#C5A15C] bg-[#FFF8ED] px-5 py-10 shadow-[0_25px_65px_rgba(75,16,34,0.22)] ring-4 ring-[#D8B66A]/20 md:px-8 md:py-12">
+
+//               {/* Inner border */}
+//               <div className="pointer-events-none absolute inset-2 border border-[#C5A15C]/40" />
+
+//               {/* Corner ornaments */}
+//               <span className="absolute left-4 top-3 text-xl text-[#C5A15C]">
+//                 ❧
+//               </span>
+
+//               <span className="absolute right-4 top-3 -scale-x-100 text-xl text-[#C5A15C]">
+//                 ❧
+//               </span>
+
+//               <span className="absolute bottom-3 left-4 -rotate-90 text-xl text-[#C5A15C]">
+//                 ❧
+//               </span>
+
+//               <span className="absolute bottom-3 right-4 rotate-90 text-xl text-[#C5A15C]">
+//                 ❧
+//               </span>
+
+//               <div className="relative">
+
+//                 <Flower2
+//                   size={25}
+//                   strokeWidth={1}
+//                   className="mx-auto mb-4 text-[#C5A15C]"
+//                 />
+
+//                 <p className="mt-4 font-calligraphy text-4xl text-[#64172D] md:text-5xl">
+//                   You&apos;re Invited
+//                 </p>
+
+//                 <div className="my-5 flex items-center justify-center gap-3">
+//                   <span className="h-px w-8 bg-[#C5A15C]" />
+
+//                   <Heart
+//                     size={13}
+//                     fill="#C5A15C"
+//                     className="text-[#C5A15C]"
+//                   />
+
+//                   <span className="h-px w-8 bg-[#C5A15C]" />
+//                 </div>
+
+//                 <p className="font-heading text-2xl font-semibold tracking-wide text-[#4B1022]">
+//                   27th &amp; 28th
+//                 </p>
+
+//                 <p className="mt-2 font-heading text-lg tracking-[0.12em] text-[#64172D]">
+//                   FEBRUARY 2027
+//                 </p>
+
+//                 <div className="mx-auto my-5 h-px w-16 bg-[#C5A15C]/70" />
+
+//                 <p className="font-body text-[9px] font-medium uppercase leading-relaxed tracking-[0.22em] text-[#A17B3C]">
+//                   Two Days of Love
+//                   <br />
+//                   &amp; Celebration
+//                 </p>
+
+//                 <p className="mt-5 font-calligraphy text-2xl text-[#64172D]">
+//                   Save the Date
+//                 </p>
+
+//                 <div className="mt-4 flex items-center justify-center gap-2 text-[#C5A15C]">
+//                   <span className="h-px w-8 bg-[#C5A15C]/50" />
+//                   <Sparkles size={13} />
+//                   <span className="h-px w-8 bg-[#C5A15C]/50" />
+//                 </div>
+
+//               </div>
+//             </div>
+//           </div>
+
+//           {/* Luxury maroon reveal cover */}
+//           {!revealed && (
+//             <button
+//               type="button"
+//               onClick={handleReveal}
+//               aria-label="Tap to reveal the wedding invitation"
+//               className="group absolute inset-[8%] z-20 flex flex-col items-center justify-center overflow-hidden rounded-sm border border-[#C5A15C] bg-gradient-to-br from-[#81243B] via-[#64172D] to-[#3F0B1C] px-5 shadow-[0_25px_65px_rgba(75,16,34,0.35)] transition-all duration-700 hover:scale-[1.025] hover:shadow-[0_30px_75px_rgba(75,16,34,0.45)] active:scale-[0.98]"
+//             >
+
+//               {/* Gold double frame */}
+//               <div className="pointer-events-none absolute inset-2 border border-[#E8D5A3]/70" />
+
+//               <div className="pointer-events-none absolute inset-4 border border-[#C5A15C]/35" />
+
+//               {/* Subtle texture */}
+//               <div
+//                 className="pointer-events-none absolute inset-0 opacity-[0.12]"
+//                 style={{
+//                   backgroundImage:
+//                     "radial-gradient(#E8D5A3 0.7px, transparent 0.7px)",
+//                   backgroundSize: "13px 13px",
+//                 }}
+//               />
+
+//               {/* Soft light */}
+//               <div className="pointer-events-none absolute -left-16 -top-20 h-56 w-56 rounded-full bg-[#E8D5A3]/10 blur-[65px]" />
+
+//               {/* Top ornament */}
+//               <div className="relative mb-7 flex items-center gap-3 text-[#D8B66A]">
+//                 <span className="h-px w-9 bg-[#C5A15C]/70" />
+//                 <Flower2 size={26} strokeWidth={1} />
+//                 <span className="h-px w-9 bg-[#C5A15C]/70" />
+//               </div>
+
+//               <p className="relative font-body text-[9px] uppercase tracking-[0.4em] text-[#E8D5A3]">
+//                 A special invitation
+//               </p>
+
+//               <p className="relative mt-5 font-calligraphy text-5xl text-[#FFF8ED] md:text-6xl">
+//                 A Surprise
+//               </p>
+
+//               <div className="relative my-6 flex items-center gap-3">
+//                 <span className="h-px w-8 bg-[#C5A15C]/60" />
+
+//                 <Sparkles
+//                   size={17}
+//                   className="text-[#E8D5A3] transition-transform duration-500 group-hover:rotate-45"
+//                 />
+
+//                 <span className="h-px w-8 bg-[#C5A15C]/60" />
+//               </div>
+
+//               {/* Tap action */}
+//               <span className="relative inline-flex items-center gap-3 border border-[#D8B66A]/70 px-7 py-3.5 text-[9px] font-semibold uppercase tracking-[0.3em] text-[#FFF0C2] transition-all duration-500 group-hover:bg-[#C5A15C]/15">
+//                 <Heart size={12} fill="currentColor" />
+//                 Tap to Reveal
+//               </span>
+
+//               <p className="relative mt-7 font-body text-[8px] uppercase tracking-[0.3em] text-[#E8D5A3]/60">
+//                 A moment of magic awaits
+//               </p>
+
+//               {/* Corner decorations */}
+//               <span className="absolute left-7 top-7 text-xl text-[#D8B66A]/70">
+//                 ✦
+//               </span>
+
+//               <span className="absolute right-7 top-7 text-xl text-[#D8B66A]/70">
+//                 ✧
+//               </span>
+
+//               <span className="absolute bottom-7 left-7 text-xl text-[#D8B66A]/70">
+//                 ✧
+//               </span>
+
+//               <span className="absolute bottom-7 right-7 text-xl text-[#D8B66A]/70">
+//                 ✦
+//               </span>
+
+//             </button>
+//           )}
+//         </div>
+
+//         {/* Message below card */}
+//         <div className="mt-9 min-h-[20px]">
+
+//           {!revealed && (
+//             <>
+//               <p className="font-calligraphy text-3xl text-[#64172D] md:text-4xl">
+//                 A Moment of Magic Awaits...
+//               </p>
+
+//             </>
+//           )}
+
+//           {revealed && (
+//             <>
+//               <p className="animate-heart-reveal font-calligraphy text-3xl text-[#64172D] md:text-4xl">
+//                 We can&apos;t wait to celebrate with you!
+//               </p>
+
+//               <button
+//                 type="button"
+//                 onClick={resetReveal}
+//                 className="mt-5 inline-flex items-center gap-2 border border-[#C5A15C]/60 px-5 py-2.5 text-[9px] font-semibold uppercase tracking-[0.2em] text-[#64172D] transition-all duration-300 hover:bg-[#64172D] hover:text-[#FFF8ED]"
+//               >
+//                 <RotateCcw size={12} />
+//                 Reveal Again
+//               </button>
+//             </>
+//           )}
+
+//         </div>
+
+//         {/* Bottom ornament */}
+//         <div className="mt-12 flex items-center justify-center gap-4">
+//           <span className="h-px w-12 bg-[#C5A15C]/50 md:w-20" />
+//           <span className="rotate-45 border border-[#C5A15C] p-1" />
+//           <span className="h-px w-12 bg-[#C5A15C]/50 md:w-20" />
+//         </div>
+
+//       </div>
+
+//       {/* Animation */}
+//       <style jsx>{`
+//         @keyframes heartReveal {
+//           0% {
+//             opacity: 0;
+//             transform: scale(0.75) translateY(12px);
+//           }
+
+//           70% {
+//             opacity: 1;
+//             transform: scale(1.04) translateY(0);
+//           }
+
+//           100% {
+//             opacity: 1;
+//             transform: scale(1);
+//           }
+//         }
+
+//         .animate-heart-reveal {
+//           animation: heartReveal 850ms cubic-bezier(.2,.8,.2,1) forwards;
+//         }
+
+//         @media (prefers-reduced-motion: reduce) {
+//           .animate-heart-reveal {
+//             animation: none;
+//           }
+//         }
+//       `}</style>
+
+//     </section>
+//   );
+// }
 
 "use client";
 
 import { useState } from "react";
-import {
-  Heart,
-  Sparkles,
-  RotateCcw,
-  Flower2,
-} from "lucide-react";
-import confetti from "canvas-confetti";
+import { Heart, Sparkles, RotateCcw, Flower2 } from "lucide-react";
+import RosePetals from "./RosePetals";
 
 export default function ScratchReveal() {
   const [revealed, setRevealed] = useState(false);
+  const [petals, setPetals] = useState([]);
 
-  const weddingColors = [
-    "#64172D",
-    "#8E263E",
-    "#C5A15C",
-    "#E8D5A3",
-    "#FFF8ED",
-  ];
+  const handleReveal = () => {
+    if (revealed) return;
 
-  const roseShape = confetti.shapeFromText({
-  text: "🌹",
-  scalar: 2,
-});
+    setRevealed(true);
 
- 
-const handleReveal = () => {
-  if (revealed) return;
+    const newPetals = Array.from({ length: 70 }, (_, i) => {
+      const side = i % 2 === 0 ? "left" : "right";
 
-  setRevealed(true);
+      return {
+        id: i,
+        side,
+        left: side === "left" ? -3 : 103,
+        top: 25 + Math.random() * 45,
+        size: 13 + Math.random() * 19,
+        delay: Math.random() * 0.8,
+        duration: 3.5 + Math.random() * 2.5,
+        rotation: Math.random() * 360,
+        travel: 180 + Math.random() * 380,
+        fall: 150 + Math.random() * 350,
+        color: Math.random() > 0.35 ? "red" : "pink",
+      };
+    });
 
-  const roseConfetti = {
-    shapes: ["circle", "square", roseShape],
-    scalar: 1.4,
-    colors: [
-      "#64172D",
-      "#8E263E",
-      "#C5A15C",
-      "#E8D5A3",
-      "#FFF8ED",
-    ],
+    setPetals(newPetals);
   };
 
-  // Grand celebration
-  confetti({
-    ...roseConfetti,
-    particleCount: 150,
-    spread: 110,
-    startVelocity: 38,
-    gravity: 0.9,
-    ticks: 220,
-    origin: { x: 0.5, y: 0.55 },
-  });
-
-  // Romantic rose showers from both sides
-  setTimeout(() => {
-    confetti({
-      ...roseConfetti,
-      particleCount: 65,
-      angle: 60,
-      spread: 75,
-      startVelocity: 35,
-      origin: { x: 0, y: 0.65 },
-    });
-
-    confetti({
-      ...roseConfetti,
-      particleCount: 65,
-      angle: 120,
-      spread: 75,
-      startVelocity: 35,
-      origin: { x: 1, y: 0.65 },
-    });
-  }, 250);
-
-  // Final romantic shower
-  setTimeout(() => {
-    confetti({
-      ...roseConfetti,
-      particleCount: 100,
-      spread: 150,
-      startVelocity: 25,
-      gravity: 0.75,
-      ticks: 260,
-      origin: { x: 0.5, y: 0.6 },
-    });
-  }, 650);
-};
-
-
-  const resetReveal = () => setRevealed(false);
+  const resetReveal = () => {
+    setRevealed(false);
+    setPetals([]);
+  };
 
   return (
-    <section className="relative isolate overflow-hidden bg-[#FFF8ED] py-24 md:px-8 md:py-32">
-
+    <section className="relative isolate overflow-hidden bg-[#FFF8ED] px-5 py-24 md:px-8 md:py-32">
       {/* Background atmosphere */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
-
         <div className="absolute -left-40 top-0 h-96 w-96 rounded-full bg-[#C5A15C]/15 blur-[120px]" />
 
         <div className="absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-[#64172D]/10 blur-[120px]" />
@@ -870,9 +1225,113 @@ const handleReveal = () => {
         </span>
       </div>
 
+      {/* Realistic falling rose petals */}
+      {/* Rose petal confetti burst */}
+      <div className="pointer-events-none absolute inset-0 z-30 overflow-hidden">
+        {/* {revealed &&
+          petals.map((petal) => {
+            const direction = petal.side === "left" ? 1 : -1;
+
+            return (
+              <div
+                key={petal.id}
+                className="rose-petal absolute"
+                style={{
+                  left: `${petal.left}%`,
+                  top: `${petal.top}%`,
+                  width: `${petal.size}px`,
+                  height: `${petal.size * 1.4}px`,
+                  animationDelay: `${petal.delay}s`,
+                  animationDuration: `${petal.duration}s`,
+                  "--petal-x": `${petal.travel * direction}px`,
+                  "--petal-y": `${petal.fall}px`,
+                  "--petal-rotation": `${petal.rotation}deg`,
+                }}
+              >
+                <svg
+                  viewBox="0 0 40 56"
+                  width="100%"
+                  height="100%"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <defs>
+                    <linearGradient
+                      id={`petal-gradient-${petal.id}`}
+                      x1="5"
+                      y1="5"
+                      x2="35"
+                      y2="52"
+                      gradientUnits="userSpaceOnUse"
+                    >
+                      {petal.color === "red" ? (
+                        <>
+                          <stop offset="0%" stopColor="#F17A86" />
+                          <stop offset="35%" stopColor="#C52D48" />
+                          <stop offset="75%" stopColor="#8B1633" />
+                          <stop offset="100%" stopColor="#510D25" />
+                        </>
+                      ) : (
+                        <>
+                          <stop offset="0%" stopColor="#FFE0E3" />
+                          <stop offset="35%" stopColor="#EFA3AE" />
+                          <stop offset="75%" stopColor="#D66C83" />
+                          <stop offset="100%" stopColor="#A83E5A" />
+                        </>
+                      )}
+                    </linearGradient>
+
+                    <linearGradient
+                      id={`petal-highlight-${petal.id}`}
+                      x1="8"
+                      y1="5"
+                      x2="30"
+                      y2="45"
+                      gradientUnits="userSpaceOnUse"
+                    >
+                      <stop offset="0%" stopColor="#FFFFFF" stopOpacity=".65" />
+                      <stop
+                        offset="45%"
+                        stopColor="#FFFFFF"
+                        stopOpacity=".12"
+                      />
+                      <stop offset="100%" stopColor="#FFFFFF" stopOpacity="0" />
+                    </linearGradient>
+                  </defs>
+
+                  <path
+                    d="M20 2 C29 7 39 18 37 30 C36 41 27 50 20 54 C13 50 4 41 3 30 C1 18 11 7 20 2Z"
+                    fill={`url(#petal-gradient-${petal.id})`}
+                  />
+
+                  <path
+                    d="M20 4 C27 10 33 19 32 29 C31 37 26 44 20 49 C15 40 12 30 14 20 C15 13 17 8 20 4Z"
+                    fill={`url(#petal-highlight-${petal.id})`}
+                  />
+
+                  <path
+                    d="M20 8 C19 22 20 37 20 49"
+                    stroke="#FFE5E7"
+                    strokeOpacity=".3"
+                    strokeWidth=".7"
+                    strokeLinecap="round"
+                  />
+
+                  <path
+                    d="M20 2 C29 7 39 18 37 30 C36 41 27 50 20 54"
+                    stroke="#FFFFFF"
+                    strokeOpacity=".2"
+                    strokeWidth=".65"
+                  />
+                </svg>
+              </div>
+            );
+          })} */}
+          {revealed && <RosePetals key="rose-celebration" />}
+      </div>
+
       {/* Main content */}
       <div className="relative z-10 mx-auto max-w-5xl text-center">
-
         {/* Eyebrow */}
         <div className="mb-5 flex items-center justify-center gap-4">
           <span className="h-px w-12 bg-gradient-to-r from-transparent to-[#C5A15C]" />
@@ -892,11 +1351,7 @@ const handleReveal = () => {
         <div className="my-6 flex items-center justify-center gap-3">
           <span className="h-px w-12 bg-[#C5A15C]/60 md:w-20" />
 
-          <Heart
-            size={16}
-            fill="#C5A15C"
-            className="text-[#C5A15C]"
-          />
+          <Heart size={16} fill="#C5A15C" className="text-[#C5A15C]" />
 
           <span className="h-px w-12 bg-[#C5A15C]/60 md:w-20" />
         </div>
@@ -907,7 +1362,6 @@ const handleReveal = () => {
 
         {/* Invitation stage */}
         <div className="relative mx-auto mt-14 flex min-h-[390px] w-full max-w-[390px] items-center justify-center md:mt-16 md:min-h-[440px]">
-
           {/* Ambient glow */}
           <div className="absolute inset-[10%] rounded-full bg-[#C5A15C]/20 blur-[65px]" />
 
@@ -916,7 +1370,7 @@ const handleReveal = () => {
 
           <div className="absolute inset-[7%] rounded-full border border-dashed border-[#C5A15C]/35" />
 
-          {/* Invitation card revealed underneath */}
+          {/* Revealed invitation */}
           <div
             className={`relative z-10 w-[84%] max-w-[320px] transition-all duration-1000 ${
               revealed
@@ -925,7 +1379,6 @@ const handleReveal = () => {
             }`}
           >
             <div className="relative overflow-hidden border border-[#C5A15C] bg-[#FFF8ED] px-5 py-10 shadow-[0_25px_65px_rgba(75,16,34,0.22)] ring-4 ring-[#D8B66A]/20 md:px-8 md:py-12">
-
               {/* Inner border */}
               <div className="pointer-events-none absolute inset-2 border border-[#C5A15C]/40" />
 
@@ -947,13 +1400,15 @@ const handleReveal = () => {
               </span>
 
               <div className="relative">
-
                 <Flower2
                   size={25}
                   strokeWidth={1}
                   className="mx-auto mb-4 text-[#C5A15C]"
                 />
 
+                <p className="font-body text-[9px] uppercase tracking-[0.35em] text-[#A17B3C]">
+                  With love and blessings
+                </p>
 
                 <p className="mt-4 font-calligraphy text-4xl text-[#64172D] md:text-5xl">
                   You&apos;re Invited
@@ -962,11 +1417,7 @@ const handleReveal = () => {
                 <div className="my-5 flex items-center justify-center gap-3">
                   <span className="h-px w-8 bg-[#C5A15C]" />
 
-                  <Heart
-                    size={13}
-                    fill="#C5A15C"
-                    className="text-[#C5A15C]"
-                  />
+                  <Heart size={13} fill="#C5A15C" className="text-[#C5A15C]" />
 
                   <span className="h-px w-8 bg-[#C5A15C]" />
                 </div>
@@ -996,7 +1447,6 @@ const handleReveal = () => {
                   <Sparkles size={13} />
                   <span className="h-px w-8 bg-[#C5A15C]/50" />
                 </div>
-
               </div>
             </div>
           </div>
@@ -1009,7 +1459,6 @@ const handleReveal = () => {
               aria-label="Tap to reveal the wedding invitation"
               className="group absolute inset-[8%] z-20 flex flex-col items-center justify-center overflow-hidden rounded-sm border border-[#C5A15C] bg-gradient-to-br from-[#81243B] via-[#64172D] to-[#3F0B1C] px-5 shadow-[0_25px_65px_rgba(75,16,34,0.35)] transition-all duration-700 hover:scale-[1.025] hover:shadow-[0_30px_75px_rgba(75,16,34,0.45)] active:scale-[0.98]"
             >
-
               {/* Gold double frame */}
               <div className="pointer-events-none absolute inset-2 border border-[#E8D5A3]/70" />
 
@@ -1080,21 +1529,21 @@ const handleReveal = () => {
               <span className="absolute bottom-7 right-7 text-xl text-[#D8B66A]/70">
                 ✦
               </span>
-
             </button>
           )}
         </div>
 
         {/* Message below card */}
-        <div className="mt-9 min-h-[20px]">
-
+        <div className="mt-9 min-h-[75px]">
           {!revealed && (
             <>
               <p className="font-calligraphy text-3xl text-[#64172D] md:text-4xl">
-                A Moment of Magic Awaits...
+                Something beautiful awaits...
               </p>
 
-             
+              <p className="mt-3 font-body text-[9px] uppercase tracking-[0.25em] text-[#806020]/75">
+                Tap the invitation to unveil your special dates
+              </p>
             </>
           )}
 
@@ -1114,7 +1563,6 @@ const handleReveal = () => {
               </button>
             </>
           )}
-
         </div>
 
         {/* Bottom ornament */}
@@ -1123,7 +1571,6 @@ const handleReveal = () => {
           <span className="rotate-45 border border-[#C5A15C] p-1" />
           <span className="h-px w-12 bg-[#C5A15C]/50 md:w-20" />
         </div>
-
       </div>
 
       {/* Animation */}
@@ -1146,16 +1593,100 @@ const handleReveal = () => {
         }
 
         .animate-heart-reveal {
-          animation: heartReveal 850ms cubic-bezier(.2,.8,.2,1) forwards;
+          animation: heartReveal 850ms cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+        }
+
+        @keyframes roseFall {
+          0% {
+            transform: translate3d(0, -5vh, 0) rotate(var(--petal-rotation))
+              scale(0.8);
+            opacity: 0;
+          }
+
+          10% {
+            opacity: 0.95;
+          }
+
+          50% {
+            transform: translate3d(calc(var(--petal-drift) * 0.5), 50vh, 0)
+              rotate(calc(var(--petal-rotation) + 180deg)) scale(1);
+          }
+
+          100% {
+            transform: translate3d(var(--petal-drift), 110vh, 0)
+              rotate(calc(var(--petal-rotation) + 420deg)) scale(0.75);
+            opacity: 0;
+          }
+        }
+
+        .rose-petal {
+          animation-name: roseFall;
+          animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1);
+          animation-fill-mode: both;
+          will-change: transform, opacity;
+          filter: drop-shadow(0 3px 4px rgba(75, 16, 34, 0.16));
         }
 
         @media (prefers-reduced-motion: reduce) {
-          .animate-heart-reveal {
+          .animate-heart-reveal,
+          .rose-petal {
+            animation: none;
+          }
+        }
+
+        @keyframes roseBurst {
+          0% {
+            opacity: 0;
+            transform: translate3d(0, 0, 0) rotate(var(--petal-rotation))
+              scale(0.4);
+          }
+
+          12% {
+            opacity: 1;
+          }
+
+          45% {
+            opacity: 1;
+            transform: translate3d(
+                calc(var(--petal-x) * 0.65),
+                calc(var(--petal-y) * 0.35),
+                0
+              )
+              rotate(calc(var(--petal-rotation) + 180deg)) scale(1);
+          }
+
+          75% {
+            opacity: 0.95;
+            transform: translate3d(
+                calc(var(--petal-x) * 0.9),
+                calc(var(--petal-y) * 0.8),
+                0
+              )
+              rotate(calc(var(--petal-rotation) + 300deg)) scale(0.9);
+          }
+
+          100% {
+            opacity: 0;
+            transform: translate3d(var(--petal-x), var(--petal-y), 0)
+              rotate(calc(var(--petal-rotation) + 480deg)) scale(0.65);
+          }
+        }
+
+        .rose-petal {
+          animation-name: roseBurst;
+          animation-timing-function: cubic-bezier(0.15, 0.65, 0.35, 1);
+          animation-fill-mode: both;
+          will-change: transform, opacity;
+          filter: drop-shadow(0 3px 4px rgba(75, 16, 34, 0.16));
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .animate-heart-reveal,
+          .rose-petal {
             animation: none;
           }
         }
       `}</style>
-
     </section>
   );
 }
