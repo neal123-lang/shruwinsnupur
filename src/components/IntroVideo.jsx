@@ -133,7 +133,7 @@ const IntroVideo = ({ onComplete }) => {
           className="absolute inset-0 z-10 flex flex-col items-center justify-center bg-black/20 text-center text-white"
         >
           {/* Play Button */}
-          {/* <div className="flex h-16 w-16 items-center justify-center rounded-full border border-[#D6B46A]/80 bg-black/30 shadow-xl backdrop-blur-md transition-transform duration-300 hover:scale-110">
+          <div className="flex h-16 w-16 items-center justify-center rounded-full border border-[#D6B46A]/80 bg-black/30 shadow-xl backdrop-blur-md transition-transform duration-300 hover:scale-110">
             {loading ? (
               <span className="h-7 w-7 animate-spin rounded-full border-2 border-white/30 border-t-[#D6B46A]" />
             ) : (
@@ -144,9 +144,9 @@ const IntroVideo = ({ onComplete }) => {
                 <path d="M8 5v14l11-7z" />
               </svg>
             )}
-          </div> */}
+          </div>
 
-          {/* <p className="mt-5 font-heading text-sm uppercase tracking-[0.3em] text-[#F5DCA4]">
+          <p className="mt-5 font-heading text-sm uppercase tracking-[0.3em] text-[#F5DCA4]">
             {loading
               ? "Preparing your invitation"
               : error
@@ -158,7 +158,7 @@ const IntroVideo = ({ onComplete }) => {
             {error
               ? "Please try again or continue to the invitation"
               : "Tap anywhere to begin"}
-          </p> */}
+          </p>
         </button>
       )}
 
