@@ -1327,7 +1327,7 @@ export default function ScratchReveal() {
               </div>
             );
           })} */}
-          {revealed && <RosePetals key="rose-celebration" />}
+          {revealed && <RosePetals key="confetti-reveal" />}
       </div>
 
       {/* Main content */}
@@ -1690,3 +1690,5 @@ export default function ScratchReveal() {
     </section>
   );
 }
+
+
