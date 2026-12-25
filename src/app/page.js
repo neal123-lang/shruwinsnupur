@@ -178,7 +178,7 @@ const page = () => {
 
       <Events />
 
-      <Gifts />
+      {/* <Gifts /> */}
 
       <Counter />
 
