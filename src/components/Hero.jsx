@@ -17,7 +17,7 @@ const Hero = () => {
       {/* Background Video */}
       <div className="absolute inset-0 z-0">
         <video
-          src="/banner_video.mp4"
+          src="/video/Banner Video.mp4"
           autoPlay
           muted
           loop
